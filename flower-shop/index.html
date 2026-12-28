@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>들꽃하루 | 계절이 머무는 동네 작은 꽃집 (샘플)</title>
+<meta name="description" content="계절이 머무는 동네 작은 꽃집, 들꽃하루. 계절 꽃다발, 드라이플라워 리스, 주말 원데이 클래스와 이번 달 휴무·오시는 길을 안내합니다. 홈페이지 제작 포트폴리오 샘플입니다.">
+<meta name="theme-color" content="#fdf6ef">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='20' fill='%234d6d50'/%3E%3Cg fill='%23f6dcd1'%3E%3Cellipse cx='20' cy='11' rx='5' ry='7'/%3E%3Cellipse cx='20' cy='11' rx='5' ry='7' transform='rotate(72 20 20)'/%3E%3Cellipse cx='20' cy='11' rx='5' ry='7' transform='rotate(144 20 20)'/%3E%3Cellipse cx='20' cy='11' rx='5' ry='7' transform='rotate(216 20 20)'/%3E%3Cellipse cx='20' cy='11' rx='5' ry='7' transform='rotate(288 20 20)'/%3E%3C/g%3E%3Ccircle cx='20' cy='20' r='4.2' fill='%23edbf6b'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&amp;family=Noto+Sans+KR:wght@300;400;500;700;800&amp;family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">본문 바로가기</a>
+
+<!-- 꽃 일러스트 공통 심볼 (페이지 안에서만 재사용) -->
+<svg class="svg-sprite" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <g id="fl-daisy">
+      <g fill="#fff9ef">
+        <ellipse cx="0" cy="-24" rx="9" ry="19"/>
+        <ellipse cx="0" cy="-24" rx="9" ry="19" transform="rotate(45)"/>
+        <ellipse cx="0" cy="-24" rx="9" ry="19" transform="rotate(90)"/>
+        <ellipse cx="0" cy="-24" rx="9" ry="19" transform="rotate(135)"/>
+        <ellipse cx="0" cy="-24" rx="9" ry="19" transform="rotate(180)"/>
+        <ellipse cx="0" cy="-24" rx="9" ry="19" transform="rotate(225)"/>
+        <ellipse cx="0" cy="-24" rx="9" ry="19" transform="rotate(270)"/>
+        <ellipse cx="0" cy="-24" rx="9" ry="19" transform="rotate(315)"/>
+      </g>
+      <circle r="12.5" fill="#edbf6b"/>
+      <circle r="7" fill="#dba449"/>
+      <circle cx="-2" cy="-2" r="2.4" fill="#c88e36" opacity=".7"/>
+    </g>
+    <g id="fl-peony">
+      <circle r="36" fill="#e9ac9b"/>
+      <circle cx="-15" cy="-13" r="21" fill="#f0bdaf"/>
+      <circle cx="15" cy="-11" r="19" fill="#f3c9bd"/>
+      <circle cx="11" cy="15" r="19" fill="#ecb5a5"/>
+      <circle cx="-13" cy="13" r="18" fill="#f3c9bd"/>
+      <circle cx="0" cy="1" r="13" fill="#dd9a86"/>
+      <circle cx="0" cy="1" r="6.5" fill="#c97f6b"/>
+    </g>
+    <g id="fl-ranun">
+      <circle r="27" fill="#c9805a"/>
+      <circle r="21" fill="#d7936d"/>
+      <circle r="15" fill="#e4ad8a"/>
+      <circle r="9" fill="#f0c7aa"/>
+      <circle r="4" fill="#ae7146"/>
+    </g>
+    <g id="fl-tulip">
+      <path d="M0 14 C-22 12 -28 -6 -22 -30 C-14 -20 -8 -12 0 -26 C8 -12 14 -20 22 -30 C28 -6 22 12 0 14 Z" fill="#f0cf85"/>
+      <path d="M0 14 C-10 8 -12 -8 0 -26 C12 -8 10 8 0 14 Z" fill="#e3b565" opacity=".85"/>
+    </g>
+    <g id="fl-leaf">
+      <path d="M0 0 C12 -16 34 -18 50 -2 C34 14 12 14 0 0 Z" fill="#628665"/>
+      <path d="M6 -1 C20 -7 34 -7 46 -2" fill="none" stroke="#4d6d50" stroke-width="1.6" opacity=".55"/>
+    </g>
+    <g id="fl-leaf-2">
+      <path d="M0 0 C12 -16 34 -18 50 -2 C34 14 12 14 0 0 Z" fill="#8fae8f"/>
+      <path d="M6 -1 C20 -7 34 -7 46 -2" fill="none" stroke="#628665" stroke-width="1.6" opacity=".6"/>
+    </g>
+    <g id="fl-gyps" fill="#fbf3e6">
+      <circle cx="0" cy="0" r="5"/>
+      <circle cx="13" cy="-8" r="4"/>
+      <circle cx="-9" cy="-11" r="4"/>
+      <circle cx="6" cy="-18" r="3.5"/>
+      <circle cx="-4" cy="10" r="3.5"/>
+      <circle cx="15" cy="6" r="3"/>
+    </g>
+  </defs>
+</svg>
+
+<!-- 상단 샘플 배지 -->
+<div class="sample-bar" role="note">
+  <span class="sample-badge">※ 홈페이지 제작 포트폴리오 샘플 (가상 가게 예시)</span>
+</div>
+
+<!-- ================= 헤더 ================= -->
+<header class="site-header" id="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#top" aria-label="들꽃하루 처음으로">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" focusable="false">
+          <rect width="40" height="40" rx="20" fill="#4d6d50"/>
+          <g fill="#f6dcd1">
+            <ellipse cx="20" cy="11" rx="5" ry="7"/>
+            <ellipse cx="20" cy="11" rx="5" ry="7" transform="rotate(72 20 20)"/>
+            <ellipse cx="20" cy="11" rx="5" ry="7" transform="rotate(144 20 20)"/>
+            <ellipse cx="20" cy="11" rx="5" ry="7" transform="rotate(216 20 20)"/>
+            <ellipse cx="20" cy="11" rx="5" ry="7" transform="rotate(288 20 20)"/>
+          </g>
+          <circle cx="20" cy="20" r="4.2" fill="#edbf6b"/>
+        </svg>
+      </span>
+      <span class="brand-text">
+        <strong>들꽃하루</strong>
+        <small>DEULKKOT HARU</small>
+      </span>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="메뉴 열기">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="주요 메뉴">
+      <a href="#shop">꽃과 클래스</a>
+      <a href="#notice">휴무·공지</a>
+      <a href="#visit">오시는 길</a>
+      <a class="btn btn-sm btn-primary nav-cta" href="#visit">예약 문의</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<span id="top"></span>
+
+<!-- ================= 히어로 ================= -->
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-copy reveal">
+      <p class="hero-script">창원의 작은 골목 끝, 작은 꽃집</p>
+      <h1>계절이 머무는<br>동네 작은 꽃집,<br><span class="hero-name">들꽃하루</span></h1>
+      <p class="lead">그날그날 가장 좋은 꽃으로 작은 다발을 묶습니다. 꽃다발 한 다발, 주말 원데이 클래스, 그리고 이번 달의 소식을 이곳에 담았습니다.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#shop">이번 달 꽃 보기
+          <svg class="ico-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="btn btn-ghost" href="#visit">예약·오시는 길</a>
+      </div>
+      <ul class="hero-info">
+        <li><span class="hi-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>
+        </span>화–일 10:00–19:00 <span class="hi-sep">·</span> 월요일 휴무</li>
+        <li><span class="hi-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 21s6.5-5.4 6.5-10.5A6.5 6.5 0 0 0 5.5 10.5C5.5 15.6 12 21 12 21Z"/><circle cx="12" cy="10.5" r="2.3"/></svg>
+        </span>경남 창원시 의창구 들꽃로 12 (예시 주소)</li>
+      </ul>
+    </div>
+
+    <div class="hero-visual reveal" aria-hidden="true">
+      <div class="hero-arch">
+        <svg class="bouquet" viewBox="40 30 350 430" focusable="false">
+          <ellipse cx="210" cy="450" rx="82" ry="8" fill="#ae7146" opacity=".16"/>
+          <g fill="none" stroke="#4d6d50" stroke-linecap="round">
+            <path d="M196 316 C170 284 140 234 130 190" stroke-width="5"/>
+            <path d="M212 316 C218 254 228 174 232 114" stroke-width="5"/>
+            <path d="M224 316 C256 284 300 234 316 196" stroke-width="5"/>
+            <path d="M216 316 C240 286 262 262 272 248" stroke-width="4"/>
+            <path d="M202 316 C188 296 168 274 160 262" stroke-width="4"/>
+            <path d="M194 316 C160 302 112 264 88 236" stroke-width="3.5"/>
+            <path d="M226 316 C264 302 316 272 346 250" stroke-width="3.5"/>
+          </g>
+          <use href="#fl-leaf" transform="translate(186 274) rotate(-155) scale(.82)"/>
+          <use href="#fl-leaf-2" transform="translate(238 270) rotate(-22) scale(.86)"/>
+          <use href="#fl-leaf" transform="translate(158 306) rotate(170) scale(.78)"/>
+          <use href="#fl-leaf-2" transform="translate(266 306) rotate(10) scale(.78)"/>
+          <use href="#fl-leaf-2" transform="translate(204 232) rotate(-165) scale(.72)"/>
+          <use href="#fl-leaf" transform="translate(250 210) rotate(-14) scale(.72)"/>
+          <use href="#fl-leaf" transform="translate(214 156) rotate(-162) scale(.62)"/>
+          <use href="#fl-leaf-2" transform="translate(240 156) rotate(-18) scale(.62)"/>
+          <use href="#fl-gyps" transform="translate(80 220) rotate(-18) scale(1.05)"/>
+          <use href="#fl-gyps" transform="translate(348 234) rotate(22) scale(.95)"/>
+          <use href="#fl-gyps" transform="translate(186 126) rotate(-12) scale(.85)"/>
+          <use href="#fl-gyps" transform="translate(298 118) rotate(12) scale(.9)"/>
+          <use href="#fl-gyps" transform="translate(96 162) rotate(-28) scale(.66)"/>
+          <use href="#fl-tulip" transform="translate(158 252) rotate(-14) scale(1.06)"/>
+          <use href="#fl-ranun" transform="translate(318 178) scale(1.08)"/>
+          <use href="#fl-daisy" transform="translate(274 232) rotate(14) scale(.72)"/>
+          <use href="#fl-peony" transform="translate(128 166) scale(1.12)"/>
+          <use href="#fl-daisy" transform="translate(234 94) scale(1.08)"/>
+          <path d="M186 308 C180 334 154 356 144 388 C134 420 156 446 186 451 C202 454 218 454 234 451 C264 446 286 420 276 388 C266 356 240 334 234 308 Z" fill="#bc8457"/>
+          <path d="M190 316 C182 340 160 362 152 390 C144 416 158 440 184 448 C172 430 164 410 168 386 C172 358 182 334 190 316 Z" fill="#d29c72" opacity=".55"/>
+          <rect x="176" y="300" width="68" height="14" rx="7" fill="#ae7146"/>
+          <rect x="176" y="300" width="68" height="5" rx="2.5" fill="#cca27d" opacity=".85"/>
+          <g fill="#f6ecdf" opacity=".92">
+            <circle cx="210" cy="398" r="4.5"/>
+            <circle cx="198" cy="406" r="3.4"/>
+            <circle cx="222" cy="406" r="3.4"/>
+            <circle cx="210" cy="414" r="2.8"/>
+          </g>
+        </svg>
+      </div>
+      <span class="sticker sticker-a">오늘의 꽃 · 수선화</span>
+      <span class="sticker sticker-b">꽃 한 다발에 마음 한 스푼</span>
+    </div>
+  </div>
+
+  <div class="flower-strip" aria-label="이번 주 들어온 꽃">
+    <div class="container strip-inner">
+      <span class="strip-label">이번 주 들어온 꽃</span>
+      <span>수선화</span><i></i>
+      <span>라넌큘러스</span><i></i>
+      <span>동백</span><i></i>
+      <span>스위트피</span><i></i>
+      <span>유칼립투스</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 꽃과 클래스 ================= -->
+<section class="section" id="shop">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">꽃과 클래스</span>
+      <h2>오늘의 꽃, 그리고 배우는 시간</h2>
+      <p class="section-lead">계절마다 달라지는 꽃으로 준비했습니다. 아래 가격은 모두 예시 가격이에요.</p>
+    </div>
+
+    <div class="product-grid">
+      <article class="product-card reveal">
+        <div class="product-art art-1" aria-hidden="true">
+          <svg viewBox="0 0 260 200" focusable="false">
+            <use href="#fl-leaf" transform="translate(118 108) rotate(-140) scale(.62)"/>
+            <use href="#fl-leaf-2" transform="translate(142 108) rotate(-40) scale(.62)"/>
+            <use href="#fl-gyps" transform="translate(78 70) rotate(-15) scale(.72)"/>
+            <use href="#fl-gyps" transform="translate(186 72) rotate(15) scale(.72)"/>
+            <use href="#fl-ranun" transform="translate(130 48) scale(.82)"/>
+            <use href="#fl-peony" transform="translate(96 74) scale(.88)"/>
+            <use href="#fl-daisy" transform="translate(164 76) scale(.78)"/>
+            <path d="M70 102 L190 102 L152 194 L108 194 Z" fill="#fff6ea" stroke="#e6d5c2" stroke-width="2.5" stroke-linejoin="round"/>
+            <path d="M104 102 L130 194 M156 102 L130 194" stroke="#eadccc" stroke-width="2" fill="none"/>
+            <path d="M70 102 L130 170 L190 102" fill="none" stroke="#efe2d2" stroke-width="2"/>
+            <path d="M130 152 L108 142 L112 164 Z" fill="#ae7146"/>
+            <path d="M130 152 L152 142 L148 164 Z" fill="#bc8457"/>
+            <circle cx="130" cy="152" r="5" fill="#915a37"/>
+            <path d="M130 157 C128 168 124 174 118 180" stroke="#ae7146" stroke-width="3" fill="none" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="product-body">
+          <div class="product-top">
+            <h3>계절 꽃다발</h3>
+            <span class="pill">대표</span>
+          </div>
+          <p>그 계절에 가장 좋은 꽃만 모아 정성껏 묶은 다발. 크기와 색감은 예약할 때 말씀해 주세요.</p>
+          <p class="price">25,000원<span>~</span></p>
+        </div>
+      </article>
+
+      <article class="product-card reveal">
+        <div class="product-art art-2" aria-hidden="true">
+          <svg viewBox="0 0 260 200" focusable="false">
+            <circle cx="130" cy="24" r="4" fill="#bc8457"/>
+            <path d="M130 55 L130 28" stroke="#c9a675" stroke-width="2.5"/>
+            <g transform="translate(130 112)">
+              <circle r="58" fill="none" stroke="#d9bb93" stroke-width="12"/>
+              <circle r="58" fill="none" stroke="#c9a675" stroke-width="2.5" stroke-dasharray="5 8" opacity=".65"/>
+              <g transform="rotate(0) translate(0 -58)"><use href="#fl-leaf" transform="rotate(-25) scale(.4)"/></g>
+              <g transform="rotate(60) translate(0 -58)"><use href="#fl-leaf-2" transform="rotate(20) scale(.4)"/></g>
+              <g transform="rotate(120) translate(0 -58)"><use href="#fl-leaf" transform="rotate(-20) scale(.4)"/></g>
+              <g transform="rotate(180) translate(0 -58)"><use href="#fl-leaf-2" transform="rotate(25) scale(.4)"/></g>
+              <g transform="rotate(240) translate(0 -58)"><use href="#fl-leaf" transform="rotate(-20) scale(.4)"/></g>
+              <g transform="rotate(300) translate(0 -58)"><use href="#fl-leaf-2" transform="rotate(20) scale(.4)"/></g>
+              <g transform="rotate(45) translate(0 -58)"><use href="#fl-gyps" transform="scale(.45)"/></g>
+              <g transform="rotate(135) translate(0 -58)"><use href="#fl-gyps" transform="scale(.45)"/></g>
+              <g transform="rotate(225) translate(0 -58)"><use href="#fl-gyps" transform="scale(.45)"/></g>
+              <g transform="rotate(315) translate(0 -58)"><use href="#fl-gyps" transform="scale(.45)"/></g>
+              <g transform="rotate(30) translate(0 -58)"><use href="#fl-peony" transform="scale(.36)"/></g>
+              <g transform="rotate(90) translate(0 -58)"><use href="#fl-daisy" transform="scale(.42)"/></g>
+              <g transform="rotate(150) translate(0 -58)"><use href="#fl-ranun" transform="scale(.48)"/></g>
+              <g transform="rotate(210) translate(0 -58)"><use href="#fl-peony" transform="scale(.36)"/></g>
+              <g transform="rotate(270) translate(0 -58)"><use href="#fl-daisy" transform="scale(.42)"/></g>
+              <g transform="rotate(330) translate(0 -58)"><use href="#fl-ranun" transform="scale(.48)"/></g>
+              <g transform="translate(0 -58)">
+                <path d="M0 2 L-17 -8 L-15 12 Z" fill="#ae7146"/>
+                <path d="M0 2 L17 -8 L15 12 Z" fill="#bc8457"/>
+                <circle cx="0" cy="2" r="4.5" fill="#915a37"/>
+                <path d="M-2 6 C-5 16 -10 22 -16 26" stroke="#ae7146" stroke-width="3" fill="none" stroke-linecap="round"/>
+                <path d="M2 6 C5 16 9 22 15 27" stroke="#bc8457" stroke-width="3" fill="none" stroke-linecap="round"/>
+              </g>
+            </g>
+          </svg>
+        </div>
+        <div class="product-body">
+          <div class="product-top">
+            <h3>드라이플라워 리스</h3>
+            <span class="pill">오래가는</span>
+          </div>
+          <p>문이나 벽에 걸어 두면 오래 곁에 두는 말린 꽃 리스. 계절 색으로 매달 조금씩 달라져요.</p>
+          <p class="price">32,000원</p>
+        </div>
+      </article>
+
+      <article class="product-card reveal">
+        <div class="product-art art-3" aria-hidden="true">
+          <svg viewBox="0 0 260 200" focusable="false">
+            <path d="M26 176 H234" stroke="#dec0a4" stroke-width="3" stroke-linecap="round"/>
+            <g fill="none" stroke="#4d6d50" stroke-linecap="round">
+              <path d="M150 108 C146 90 138 78 130 70" stroke-width="4"/>
+              <path d="M150 108 C150 84 150 66 150 52" stroke-width="4"/>
+              <path d="M150 108 C156 92 164 80 174 72" stroke-width="4"/>
+            </g>
+            <use href="#fl-leaf" transform="translate(140 94) rotate(-150) scale(.42)"/>
+            <use href="#fl-leaf-2" transform="translate(160 94) rotate(-25) scale(.42)"/>
+            <use href="#fl-peony" transform="translate(126 64) scale(.55)"/>
+            <use href="#fl-daisy" transform="translate(152 42) scale(.52)"/>
+            <use href="#fl-tulip" transform="translate(178 66) rotate(14) scale(.6)"/>
+            <rect x="118" y="106" width="64" height="66" rx="10" fill="#fff8ee" stroke="#d6b994" stroke-width="3"/>
+            <rect x="122" y="126" width="56" height="42" rx="7" fill="#e7eee7" opacity=".75"/>
+            <path d="M130 116 v44" stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity=".9"/>
+            <rect x="114" y="100" width="72" height="10" rx="5" fill="#fff8ee" stroke="#d6b994" stroke-width="3"/>
+            <g transform="translate(74 134) rotate(-42)">
+              <g fill="none" stroke="#ae7146" stroke-width="4" stroke-linecap="round">
+                <path d="M-2 0 L44 -9"/>
+                <path d="M2 0 L44 9"/>
+                <path d="M-8 -2 L-22 -10"/>
+                <path d="M-8 2 L-22 10"/>
+              </g>
+              <ellipse cx="-28" cy="-13" rx="9" ry="7.5" fill="none" stroke="#ae7146" stroke-width="4" transform="rotate(-20 -28 -13)"/>
+              <ellipse cx="-28" cy="13" rx="9" ry="7.5" fill="none" stroke="#ae7146" stroke-width="4" transform="rotate(20 -28 13)"/>
+              <circle cx="0" cy="0" r="3.5" fill="#915a37"/>
+            </g>
+            <g transform="rotate(6 210 120)">
+              <path d="M186 106 L198 98" stroke="#c9a675" stroke-width="2"/>
+              <rect x="182" y="100" width="56" height="40" rx="8" fill="#fffdf9" stroke="#e6d5c2" stroke-width="2"/>
+              <text x="210" y="122" text-anchor="middle" font-size="11" font-weight="700" fill="#ae7146">토 2시</text>
+              <text x="210" y="133" text-anchor="middle" font-size="7.5" fill="#7e7166">꽃다발 클래스</text>
+            </g>
+            <ellipse cx="92" cy="170" rx="7" ry="3.5" fill="#eebfb1" transform="rotate(-20 92 170)"/>
+            <ellipse cx="178" cy="168" rx="6" ry="3" fill="#f0cf85" transform="rotate(15 178 168)"/>
+          </svg>
+        </div>
+        <div class="product-body">
+          <div class="product-top">
+            <h3>주말 원데이 클래스</h3>
+            <span class="pill">토요일</span>
+          </div>
+          <p>나만의 계절 꽃다발을 직접 만들어 보는 시간. 토요일 오후 2시, 약 2시간, 정원 6명.</p>
+          <p class="price">45,000원<span>/ 1인</span></p>
+        </div>
+      </article>
+
+      <article class="product-card reveal">
+        <div class="product-art art-4" aria-hidden="true">
+          <svg viewBox="0 0 260 200" focusable="false">
+            <path d="M40 172 H220" stroke="#dec0a4" stroke-width="3" stroke-linecap="round"/>
+            <g fill="none" stroke="#4d6d50" stroke-linecap="round">
+              <path d="M138 122 C134 106 126 94 118 86" stroke-width="3.5"/>
+              <path d="M140 122 C140 100 140 84 140 68" stroke-width="3.5"/>
+              <path d="M144 122 C150 108 158 98 166 90" stroke-width="3.5"/>
+            </g>
+            <use href="#fl-leaf" transform="translate(128 108) rotate(-155) scale(.4)"/>
+            <use href="#fl-leaf-2" transform="translate(152 108) rotate(-25) scale(.4)"/>
+            <use href="#fl-gyps" transform="translate(112 72) rotate(-20) scale(.55)"/>
+            <use href="#fl-gyps" transform="translate(170 76) rotate(20) scale(.55)"/>
+            <use href="#fl-daisy" transform="translate(140 60) scale(.46)"/>
+            <use href="#fl-peony" transform="translate(114 96) scale(.56)"/>
+            <use href="#fl-tulip" transform="translate(168 98) rotate(12) scale(.58)"/>
+            <rect x="114" y="122" width="52" height="48" rx="9" fill="#fff8ee" stroke="#d6b994" stroke-width="3"/>
+            <rect x="118" y="140" width="44" height="26" rx="6" fill="#e7eee7" opacity=".75"/>
+            <path d="M124 132 v30" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" opacity=".9"/>
+            <path d="M114 131 h52" stroke="#bc8457" stroke-width="3"/>
+            <path d="M140 131 L128 121 L130 138 Z" fill="#ae7146"/>
+            <path d="M140 131 L152 121 L150 138 Z" fill="#bc8457"/>
+            <circle cx="140" cy="131" r="4" fill="#915a37"/>
+            <ellipse cx="88" cy="164" rx="6" ry="3" fill="#eebfb1" transform="rotate(-15 88 164)"/>
+            <ellipse cx="186" cy="160" rx="5" ry="2.6" fill="#f0cf85" transform="rotate(18 186 160)"/>
+          </svg>
+        </div>
+        <div class="product-body">
+          <div class="product-top">
+            <h3>미니 꽃다발</h3>
+            <span class="pill">부담 없이</span>
+          </div>
+          <p>책상 위에, 식탁 위에 올려 두기 좋은 한 손 크기의 작은 다발. 선물용으로도 좋아요.</p>
+          <p class="price">15,000원<span>~</span></p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 이번 달 휴무 · 공지 ================= -->
+<section class="section section--notice" id="notice">
+  <div class="container">
+    <div class="notice-card reveal">
+      <span class="tape" aria-hidden="true"></span>
+      <div class="notice-head">
+        <div>
+          <span class="eyebrow">이번 달 소식</span>
+          <h2>12월 휴무 · 공지</h2>
+        </div>
+        <span class="notice-month">2026. 12.</span>
+      </div>
+
+      <div class="notice-grid">
+        <div class="notice-col">
+          <h3>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="5.5" width="16" height="14.5" rx="3"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4"/></svg>
+            휴무 안내
+          </h3>
+          <ul>
+            <li><span class="date">매주 월요일</span><span>정기 휴무</span></li>
+            <li><span class="date">12.25 (금)</span><span>성탄절 휴무</span></li>
+            <li><span class="date">12.31 (목) – 1.1 (금)</span><span>연말 휴무</span></li>
+          </ul>
+        </div>
+        <div class="notice-col">
+          <h3>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4a5 5 0 0 0-5 5v4l-1.8 3h13.6L17 13V9a5 5 0 0 0-5-5Z"/><path d="M10 19.5a2 2 0 0 0 4 0"/></svg>
+            공지 사항
+          </h3>
+          <ul class="dot-list">
+            <li>연말 성수기 꽃다발은 3일 전까지 미리 예약해 주세요.</li>
+            <li>토요일 원데이 클래스는 정원 6명, 전화로 예약받습니다.</li>
+            <li>12월 한 달 동안 크리스마스 리스 주문을 받습니다.</li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="notice-meta"><span aria-hidden="true">✎</span> 이 휴무·공지 박스는 매달 새 소식으로 바뀌는 곳이에요. (월 관리 구역)</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 오시는 길 ================= -->
+<section class="section" id="visit">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">오시는 길 · 예약 문의</span>
+      <h2>가까운 곳에서, 편하게 들러 주세요</h2>
+      <p class="section-lead">예약 없이 바로 사 가실 수 있는 다발도 매일 준비해 둡니다.</p>
+    </div>
+
+    <div class="visit-grid">
+      <div class="map-card reveal">
+        <svg class="map-svg" viewBox="0 0 480 290" role="img" aria-label="들꽃하루 약도 (예시 지도)">
+          <rect width="480" height="290" fill="#f7f1e7"/>
+          <path d="M330 20 C380 10 440 40 448 90 C452 130 410 150 370 140 C330 130 310 90 320 60 C324 44 322 30 330 20Z" fill="#dfe9df"/>
+          <path d="M30 210 C60 180 120 190 130 226 C136 252 100 272 64 268 C36 264 18 236 30 210Z" fill="#e7eee3"/>
+          <g fill="#efe5d6">
+            <rect x="58" y="40" width="86" height="70" rx="8"/>
+            <rect x="206" y="36" width="88" height="66" rx="8"/>
+            <rect x="204" y="196" width="96" height="64" rx="8"/>
+            <rect x="350" y="190" width="84" height="68" rx="8"/>
+            <rect x="62" y="186" width="70" height="52" rx="8"/>
+          </g>
+          <path d="M0 150 H480" stroke="#fffdf9" stroke-width="30"/>
+          <path d="M0 150 H480" stroke="#e8d9c6" stroke-width="2" stroke-dasharray="12 10"/>
+          <path d="M170 0 V290" stroke="#fffdf9" stroke-width="26"/>
+          <path d="M170 0 V290" stroke="#e8d9c6" stroke-width="2" stroke-dasharray="12 10"/>
+          <path d="M330 0 V290" stroke="#fffdf9" stroke-width="18"/>
+          <text x="26" y="130" font-size="11" fill="#8a7b6c">들꽃로</text>
+          <text x="392" y="188" text-anchor="end" font-size="11" fill="#8a7b6c">시청 방면 →</text>
+          <text x="20" y="188" font-size="11" fill="#8a7b6c">← 창원중앙역</text>
+          <g transform="translate(262 108)">
+            <ellipse cx="0" cy="46" rx="20" ry="6" fill="#75492f" opacity=".18"/>
+            <path d="M0 46 C-18 24 -22 14 -22 2 A22 22 0 1 1 22 2 C22 14 18 24 0 46Z" fill="#ae7146"/>
+            <circle cx="0" cy="2" r="10" fill="#faf6f0"/>
+            <circle cx="0" cy="2" r="4.5" fill="#bc8457"/>
+          </g>
+          <g>
+            <rect x="288" y="84" width="98" height="36" rx="10" fill="#fffdf9" stroke="#e6d5c2" stroke-width="1.5"/>
+            <text x="337" y="107" text-anchor="middle" font-size="13" font-weight="700" fill="#5f3c27">들꽃하루</text>
+          </g>
+        </svg>
+        <div class="map-caption">
+          <strong>경남 창원시 의창구 들꽃로 12, 1층 <em>(예시 주소)</em></strong>
+          <p>들꽃로 큰길에서 골목으로 들어와 오른쪽 첫 가게예요. 건물 뒤에 주차 자리 2대가 있습니다.</p>
+        </div>
+      </div>
+
+      <div class="info-card reveal">
+        <h3>영업시간</h3>
+        <dl class="hours">
+          <div><dt>화요일 – 금요일</dt><dd>10:00 – 19:00</dd></div>
+          <div><dt>토요일</dt><dd>10:00 – 19:00 <small>(클래스 14:00)</small></dd></div>
+          <div><dt>일요일</dt><dd>11:00 – 17:00</dd></div>
+          <div class="off"><dt>월요일</dt><dd>정기 휴무</dd></div>
+        </dl>
+        <ul class="info-list">
+          <li><span>주소</span><div>경남 창원시 의창구 들꽃로 12, 1층 <em>(예시 주소)</em></div></li>
+          <li><span>전화</span><div>055-000-0000 <em>(예시 번호)</em></div></li>
+          <li><span>주차</span><div>건물 뒤 2대</div></li>
+          <li><span>예약</span><div>전화 · 카카오톡 채널 @들꽃하루 <em>(예시)</em></div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ================= 푸터 ================= -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="f-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" focusable="false">
+          <rect width="40" height="40" rx="20" fill="#4d6d50"/>
+          <g fill="#f6dcd1">
+            <ellipse cx="20" cy="11" rx="5" ry="7"/>
+            <ellipse cx="20" cy="11" rx="5" ry="7" transform="rotate(72 20 20)"/>
+            <ellipse cx="20" cy="11" rx="5" ry="7" transform="rotate(144 20 20)"/>
+            <ellipse cx="20" cy="11" rx="5" ry="7" transform="rotate(216 20 20)"/>
+            <ellipse cx="20" cy="11" rx="5" ry="7" transform="rotate(288 20 20)"/>
+          </g>
+          <circle cx="20" cy="20" r="4.2" fill="#edbf6b"/>
+        </svg>
+      </span>
+      <div><strong>들꽃하루</strong><p>계절이 머무는 동네 작은 꽃집</p></div>
+    </div>
+    <nav class="footer-nav" aria-label="바닥글 메뉴">
+      <a href="#shop">꽃과 클래스</a>
+      <a href="#notice">휴무·공지</a>
+      <a href="#visit">오시는 길</a>
+      <a href="../studio/index.html">만든 곳 · 오케이썬 웹 스튜디오</a>
+      <a href="../index.html">포트폴리오 목록</a>
+    </nav>
+    <p class="footer-copy">© 들꽃하루 (포트폴리오 샘플 예시) · 이 페이지는 가상의 가게를 예시로 만든 샘플입니다.</p>
+  </div>
+</footer>
+
+<script src="app.js" defer></script>
+</body>
+</html>
