@@ -57,6 +57,16 @@ header{
   background-repeat:no-repeat;
   box-shadow:0 10px 30px rgba(70,52,34,.18);
 }
+/* StPageFlip이 페이지 요소의 인라인 style(cssText)을 덮어쓰므로, 쪽 그림은 안쪽 div에 둔다 */
+.page-leaf{
+  position:absolute;
+  left:0;top:0;
+  width:100%;height:100%;
+  background-size:100% 100%;
+  background-position:center;
+  background-repeat:no-repeat;
+  pointer-events:none;
+}
 footer{
   flex:0 0 auto;
   padding:6px 12px calc(10px + env(safe-area-inset-bottom));
@@ -342,7 +352,10 @@ footer{
     for (var i = 0; i < TOTAL; i++) {
       var pg = document.createElement('div');
       pg.className = 'page';
-      pg.style.backgroundImage = 'url("' + PAGES[i] + '")';
+      var leaf = document.createElement('div');
+      leaf.className = 'page-leaf';
+      leaf.style.backgroundImage = 'url("' + PAGES[i] + '")';
+      pg.appendChild(leaf);
       book.appendChild(pg);
     }
     holder.appendChild(book);
