@@ -1044,6 +1044,8 @@ img{max-width:100%;height:auto;}
 .contact-list small{display:block;font-size:.76rem;color:var(--ink-muted);line-height:1.35;}
 .contact-list strong{display:block;font-size:1rem;font-weight:800;color:var(--ink);line-height:1.4;}
 .contact-list strong em{font-style:normal;font-size:.8rem;font-weight:500;color:var(--ink-muted);}
+.c-ico--kakao{background:#fee500;border-color:#f0d800;color:#3b1e1e;}
+.contact-cta{margin-top:16px;}
 .contact-note{margin:14px 0 0;font-size:.79rem;color:var(--ink-muted);line-height:1.62;}
 
 /* ---------- 푸터 ---------- */
