@@ -154,6 +154,7 @@ img,svg,video,iframe{max-width:100%;}
 .card-grid > .reveal:nth-child(3),
 .portfolio-grid > .reveal:nth-child(3),
 .record-grid > .reveal:nth-child(3){transition-delay:.16s;}
+.card-grid > .reveal:nth-child(4){transition-delay:.24s;}
 .portfolio-grid > .reveal:nth-child(4){transition-delay:.24s;}
 .portfolio-grid > .reveal:nth-child(5){transition-delay:.3s;}
 .portfolio-grid > .reveal:nth-child(6){transition-delay:.36s;}
@@ -530,7 +531,7 @@ img,svg,video,iframe{max-width:100%;}
 /* ---------- 추천 대상 카드 ---------- */
 .card-grid{
   display:grid;
-  grid-template-columns:repeat(3,minmax(0,1fr));
+  grid-template-columns:repeat(2,minmax(0,1fr));
   gap:22px;
 }
 .card-grid > *,
@@ -579,6 +580,7 @@ img,svg,video,iframe{max-width:100%;}
 .ico-terra{background:#f8ecdf;color:var(--terra-700);}
 .ico-sage{background:var(--sage-100);color:var(--sage-700);}
 .ico-butter{background:#fbf1d9;color:#96681f;}
+.ico-rose{background:#fae7e2;color:#a85f50;}
 .aud-card h3{
   margin:0 0 8px;
   font-size:1.18rem;
@@ -611,6 +613,13 @@ img,svg,video,iframe{max-width:100%;}
   background:var(--terra-400);
   margin-top:.5em;
   flex:none;
+}
+.aud-card > p.aud-note{
+  margin:12px 0 0;
+  font-size:.8rem;
+  font-weight:500;
+  color:var(--ink-muted);
+  line-height:1.55;
 }
 
 /* ---------- 제작 · 월 관리 안내 ---------- */
