@@ -101,6 +101,14 @@
     if (!link) return;
     var target = document.getElementById(link.getAttribute('href').slice(1));
     if (!target) return;
+    /* 등장 효과(translateY 20px)가 남아 있으면 스크롤 도착 위치가 20px 어긋나므로
+       대상 카드를 먼저 제자리에 보이게 한 뒤 스크롤되게 한다 */
+    if (target.classList.contains('reveal') && !target.classList.contains('is-in')) {
+      target.style.transition = 'none';
+      target.classList.add('is-in');
+      void target.offsetWidth;
+      target.style.transition = '';
+    }
     pendingTarget = target;
     window.clearTimeout(pendingTimer);
     /* 스크롤이 도착한 뒤에 반짝임이 보이도록 (scrollend 우선, 아니면 0.9초 뒤) */
