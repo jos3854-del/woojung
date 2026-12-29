@@ -670,6 +670,7 @@ img,svg,video,iframe{max-width:100%;}
 .aud-more-arrow{display:inline-block; transition:transform .25s ease;}
 .aud-card:hover .aud-more{background:var(--cream-100); border-color:var(--cream-300); color:var(--terra-800);}
 .aud-card:hover .aud-more-arrow{transform:translateY(2px);}
+.aud-card:hover .aud-more-arrow.is-up{transform:translateY(-2px);}
 
 /* ---------- 제작 · 월 관리 안내 ---------- */
 .pricing-quote{
@@ -1786,7 +1787,8 @@ img,svg,video,iframe{max-width:100%;}
     border-color:var(--terra-500);
     box-shadow:0 0 0 4px rgba(174,113,70,.22), var(--shadow-card);
   }
-  .aud-more-arrow, .aud-card:hover .aud-more-arrow{transform:none;}
+  .aud-more-arrow, .aud-card:hover .aud-more-arrow,
+  .aud-more-arrow.is-up, .aud-card:hover .aud-more-arrow.is-up{transform:none;}
 }
 
 /* ---------- 인쇄 ---------- */
