@@ -69,4 +69,28 @@
       });
     }, 60);
   }
+
+  /* 4) 꽃다발 영상: 움직임을 줄이는 설정이면 멈춘 포스터로 두고, 화면에 보일 때만 재생 */
+  var motion = document.querySelector('.motion-video');
+  if (motion) {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      motion.removeAttribute('autoplay');
+      motion.removeAttribute('loop');
+      motion.setAttribute('controls', '');
+      motion.setAttribute('preload', 'metadata');
+      try { motion.pause(); } catch (e) {}
+    } else if ('IntersectionObserver' in window) {
+      var vio = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            var p = motion.play();
+            if (p && p.catch) p.catch(function () {});
+          } else {
+            motion.pause();
+          }
+        });
+      }, { threshold: 0.25 });
+      vio.observe(motion);
+    }
+  }
 })();
