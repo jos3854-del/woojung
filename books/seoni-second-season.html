@@ -84,6 +84,9 @@ footer{
 .btn:active{transform:scale(.97);background:#f0e6d6;}
 .btn:disabled{opacity:.32;}
 .btn.on{background:var(--accent);border-color:var(--accent);color:#fff;}
+a.btn{text-decoration:none;display:inline-flex;align-items:center;justify-content:center;}
+.btn-home{border-color:#c9aa85;background:linear-gradient(135deg,#f6ead9,#ead7bd);color:#6b4a2f;box-shadow:0 2px 8px rgba(122,92,66,.14);}
+.btn-home:active{transform:scale(.97);background:#e4d1b4;}
 .counter{
   font-size:14.5px;font-weight:700;color:var(--accent);
   min-width:104px;text-align:center;font-variant-numeric:tabular-nums;
@@ -160,6 +163,8 @@ footer{
 }
 #z-label{font-size:13px;min-width:64px;text-align:center;font-variant-numeric:tabular-nums;}
 @media (max-width:440px){.h-badge{display:none;}}
+@media (max-width:560px){#hint{bottom:calc(160px + env(safe-area-inset-bottom));}}
+@media (max-width:400px){.ctl-row{gap:6px;}.btn{font-size:12.5px;padding:8px 12px;}}
 #z-scroll{
   flex:1 1 auto;min-height:0;overflow:auto;-webkit-overflow-scrolling:touch;
   background:#2c2620;padding:6px 0 56px;
@@ -197,6 +202,7 @@ footer{
     <button type="button" class="btn" id="btn-toc">☰ 목차</button>
     <button type="button" class="btn on" id="btn-sound">🔊 소리 켜짐</button>
     <button type="button" class="btn" id="btn-zoom">🔍 크게 보기</button>
+    <a class="btn btn-home" href="https://kimmans.my.canva.site/cp6agqk6cnv8n2zk" target="_blank" rel="noopener noreferrer">오케이썬 홈페이지 ↗</a>
   </div>
 </footer>
 
