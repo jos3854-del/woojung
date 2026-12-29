@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>마음 머문 길 | 경남 사계절 나들이 — 봄 창원·여름 통영·가을 밀양·겨울 김해 (샘플)</title>
+<meta name="description" content="경남 사계절 나들이 소개 페이지 '마음 머문 길'. 봄 창원 벚꽃길, 여름 통영 항구 길, 가을 밀양 억새와 누각 길, 겨울 김해 호숫가 산책과 하루 나들이 팁, 이달의 안내를 담았습니다. 홈페이지 제작 포트폴리오 샘플입니다.">
+<meta name="theme-color" content="#F7F9FA">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='20' fill='%23284654'/%3E%3Ccircle cx='26' cy='13' r='5' fill='%23EBC4B8'/%3E%3Cpath d='M7 30 C 12 22, 17 26, 21 20 S 29 16, 33 10' fill='none' stroke='%23F7E4DD' stroke-width='2.4' stroke-linecap='round' stroke-dasharray='1 4.6'/%3E%3Ccircle cx='8' cy='31' r='2.4' fill='%23C87A6B'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600&amp;family=Gowun+Batang:wght@400;700&amp;family=Noto+Sans+KR:wght@300;400;500;700;800&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">본문 바로가기</a>
+
+<!-- 상단 샘플 배지 -->
+<div class="sample-bar" role="note">
+  <span class="sample-badge">※ 홈페이지 제작 포트폴리오 샘플 (가상 안내 페이지 예시)</span>
+</div>
+
+<!-- ================= 헤더 ================= -->
+<header class="site-header" id="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#top" aria-label="마음 머문 길 처음으로">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" focusable="false">
+          <circle cx="20" cy="20" r="20" fill="#284654"/>
+          <circle cx="26" cy="13" r="5" fill="#EBC4B8"/>
+          <path d="M7 30 C 12 22, 17 26, 21 20 S 29 16, 33 10" fill="none" stroke="#F7E4DD" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="1 4.6"/>
+          <circle cx="8" cy="31" r="2.4" fill="#C87A6B"/>
+        </svg>
+      </span>
+      <span class="brand-text">
+        <strong>마음 머문 길</strong>
+        <small>GYEONGNAM SLOW WALKS</small>
+      </span>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="메뉴 열기">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="주요 메뉴">
+      <a href="#spots">사계절 네 곳</a>
+      <a href="#tips">나들이 팁</a>
+      <a href="#notice">이달의 안내</a>
+      <a href="#map">경남 지도</a>
+      <a class="btn btn-sm btn-primary nav-cta" href="#spots">나들이 코스 보기</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<span id="top"></span>
+
+<!-- ================= 히어로 ================= -->
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-copy reveal">
+      <p class="hero-script">Slow walk through Gyeongnam — 계절마다 다른 바람을 따라</p>
+      <h1>계절이 바뀔 때마다,<br>천천히 걷고 싶은<br><span class="hero-name">경남 네 곳</span></h1>
+      <p class="lead">봄의 벚꽃길, 여름의 푸른 항구, 가을의 억새 언덕, 겨울의 고요한 호숫가. 경남의 네 계절을 한 곳씩 골라 천천히 걷는 나들이를 소개합니다.</p>
+
+      <ul class="season-chips" aria-label="사계절 칩">
+        <li class="chip chip--spring"><i aria-hidden="true"></i>봄 · 벚꽃</li>
+        <li class="chip chip--summer"><i aria-hidden="true"></i>여름 · 바다</li>
+        <li class="chip chip--autumn"><i aria-hidden="true"></i>가을 · 억새</li>
+        <li class="chip chip--winter"><i aria-hidden="true"></i>겨울 · 호수</li>
+      </ul>
+
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#spots">사계절 네 곳 보기
+          <svg class="ico-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="btn btn-ghost" href="#tips">하루 나들이 팁</a>
+      </div>
+
+      <ul class="hero-info">
+        <li><span class="hi-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 21s6.5-5.4 6.5-10.5A6.5 6.5 0 0 0 5.5 10.5C5.5 15.6 12 21 12 21Z"/><circle cx="12" cy="10.5" r="2.3"/></svg>
+        </span>봄 창원 <span class="hi-sep">·</span> 여름 통영 <span class="hi-sep">·</span> 가을 밀양 <span class="hi-sep">·</span> 겨울 김해</li>
+        <li><span class="hi-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>
+        </span>감성 소개와 걷기 좋은 시간대만 담은 예시 안내예요. 실제 운영시간·입장료는 공식 안내를 확인해 주세요.</li>
+      </ul>
+    </div>
+
+    <div class="hero-visual reveal">
+      <div class="hero-frame">
+        <img class="hero-photo" src="images/hero.jpg" width="864" height="1020" alt="맑은 아침 남해의 바다와 섬을 바라보며 이어지는 나무 데크 해안 산책길" fetchpriority="high" decoding="async">
+      </div>
+      <span class="sticker sticker-a">봄 · 창원 벚꽃길</span>
+      <span class="sticker sticker-b">겨울 · 김해 호숫가</span>
+    </div>
+  </div>
+
+  <div class="season-strip" aria-label="경남 사계절 나들이 네 곳">
+    <div class="container strip-inner">
+      <span class="strip-label">사계절 네 곳</span>
+      <span><i class="dot dot--spring" aria-hidden="true"></i>봄 · 창원</span><em aria-hidden="true"></em>
+      <span><i class="dot dot--summer" aria-hidden="true"></i>여름 · 통영</span><em aria-hidden="true"></em>
+      <span><i class="dot dot--autumn" aria-hidden="true"></i>가을 · 밀양</span><em aria-hidden="true"></em>
+      <span><i class="dot dot--winter" aria-hidden="true"></i>겨울 · 김해</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 경남 사계절 나들이 4곳 ================= -->
+<section class="section" id="spots">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">경남 사계절 나들이 4곳</span>
+      <h2>계절마다 다른 얼굴을 가진 네 곳</h2>
+      <p class="section-lead">계절의 분위기를 따라 네 곳을 골라 보았어요. 아래 소개는 감성 안내 예시로, 실제 입장료·운영시간·주차 정보는 적지 않았습니다. 방문 전 공식 안내를 꼭 확인해 주세요.</p>
+    </div>
+
+    <div class="spot-grid">
+      <!-- 봄 · 창원 -->
+      <article class="spot-card reveal">
+        <div class="spot-art spot-art--photo">
+          <img src="images/changwon-spring.jpg" width="1200" height="750" loading="lazy" decoding="async" alt="벚꽃이 활짝 핀 나무들이 길게 이어진 공원 산책길, 바닥에 흩날린 꽃잎과 나무 벤치">
+          <span class="spot-season spot-season--spring">봄 · 창원</span>
+        </div>
+        <div class="spot-body">
+          <h3>벚꽃이 눈처럼 내리는 산책길</h3>
+          <p class="spot-desc">길 양쪽으로 벚나무가 길게 이어져, 바람이 불면 꽃잎이 눈처럼 흩날리는 산책길이에요. 천천히 걸으며 사진을 남기기 좋은 봄의 길입니다.</p>
+          <dl class="spot-meta">
+            <div><dt>추천 계절</dt><dd>봄, 벚꽃이 피는 3~4월</dd></div>
+            <div><dt>걷기 좋은 시간</dt><dd>오전 늦게부터 오후 일찍, 햇살이 부드러운 때</dd></div>
+            <div><dt>한 줄 팁</dt><dd>바람이 잦아든 아침이 한적하고 꽃잎 길이 가장 고와요.</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <!-- 여름 · 통영 -->
+      <article class="spot-card reveal">
+        <div class="spot-art spot-art--photo">
+          <img src="images/tongyeong-summer.jpg" width="1200" height="750" loading="lazy" decoding="async" alt="푸른 바다와 초록 섬을 배경으로 작은 어선들이 정박한 항구와 나무 데크가 있는 여름 바닷가 마을">
+          <span class="spot-season spot-season--summer">여름 · 통영</span>
+        </div>
+        <div class="spot-body">
+          <h3>푸른 바다와 섬을 품은 항구 길</h3>
+          <p class="spot-desc">초록 섬이 점점이 떠 있는 바다를 곁에 두고, 항구와 골목을 잇는 길을 걷는 곳이에요. 파도 소리와 짙은 바다빛이 여름의 통영을 닮았습니다.</p>
+          <dl class="spot-meta">
+            <div><dt>추천 계절</dt><dd>여름, 바다가 가장 푸른 6~8월</dd></div>
+            <div><dt>걷기 좋은 시간</dt><dd>해가 높이 오르기 전 아침, 또는 해 질 무렵</dd></div>
+            <div><dt>한 줄 팁</dt><dd>그늘이 적은 바닷길이니 양산과 모자, 물 한 병을 꼭 챙겨요.</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <!-- 가을 · 밀양 -->
+      <article class="spot-card reveal">
+        <div class="spot-art spot-art--photo">
+          <img src="images/miryang-autumn.jpg" width="1200" height="750" loading="lazy" decoding="async" alt="노을빛으로 물든 억새 언덕 능선 위에 앉아 있는 전통 누각">
+          <span class="spot-season spot-season--autumn">가을 · 밀양</span>
+        </div>
+        <div class="spot-body">
+          <h3>노을빛 억새와 고즈넉한 누각 길</h3>
+          <p class="spot-desc">언덕을 가득 채운 억새가 바람에 물결치고, 능선 위 누각이 조용히 앉아 있는 길이에요. 가을 햇살이 억새를 금빛으로 물들이는 풍경이 참 좋습니다.</p>
+          <dl class="spot-meta">
+            <div><dt>추천 계절</dt><dd>가을, 억새가 무성한 10~11월</dd></div>
+            <div><dt>걷기 좋은 시간</dt><dd>해 질 무렵, 노을이 억새에 번지는 때</dd></div>
+            <div><dt>한 줄 팁</dt><dd>노을을 보려면 조금 일찍 올라가 여유 있게 자리를 잡아요.</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <!-- 겨울 · 김해 -->
+      <article class="spot-card reveal">
+        <div class="spot-art spot-art--photo">
+          <img src="images/gimhae-winter.jpg" width="1200" height="750" loading="lazy" decoding="async" alt="겨울 해 질 녘 호수에 노을이 비치는 고요한 호숫가 산책로와 따뜻한 불빛이 켜진 전통 찻집">
+          <span class="spot-season spot-season--winter">겨울 · 김해</span>
+        </div>
+        <div class="spot-body">
+          <h3>차분한 호숫가와 따뜻한 찻집 산책</h3>
+          <p class="spot-desc">고요한 호수를 곁에 두고 천천히 걷다가, 창가에 앉아 따뜻한 차 한 잔으로 몸을 녹이기 좋은 길이에요. 겨울의 조용한 공기가 그대로 느껴집니다.</p>
+          <dl class="spot-meta">
+            <div><dt>추천 계절</dt><dd>겨울, 호수가 가장 고요한 12~2월</dd></div>
+            <div><dt>걷기 좋은 시간</dt><dd>오후 늦게, 호수에 노을이 내려앉는 때</dd></div>
+            <div><dt>한 줄 팁</dt><dd>노을을 본 뒤 따뜻한 차 한 잔으로 하루를 마무리해요.</dd></div>
+          </dl>
+        </div>
+      </article>
+    </div>
+
+    <p class="spots-note">이 사진들은 샘플 여행지 소개용으로 만든 예시 이미지입니다.</p>
+  </div>
+</section>
+
+<!-- ================= 하루 나들이 팁 & 준비물 체크 ================= -->
+<section class="section section--tips" id="tips">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">하루 나들이 팁 &amp; 준비물 체크</span>
+      <h2>하루를 알차게 걷는 세 가지 작은 습관</h2>
+      <p class="section-lead">멀리 가지 않아도 좋아요. 가까운 경남의 한 곳을 고르고, 몸이 가벼운 채로 천천히 걸어 보세요.</p>
+    </div>
+
+    <figure class="tip-photo reveal">
+      <img src="images/tea-tip.jpg" width="1200" height="750" loading="lazy" decoding="async" alt="호수가 보이는 창가 나무 테이블 위, 김이 피어오르는 따뜻한 차 한 잔과 펼친 여행 수첩, 접어 둔 지도">
+      <figcaption>창가에 앉아 호수를 바라보며 따뜻한 차 한 잔 — 하루 산책의 마무리</figcaption>
+    </figure>
+
+    <div class="tip-grid">
+      <article class="tip-card reveal">
+        <span class="tip-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M18.5 5.5l-1.7 1.7M7.2 16.8l-1.7 1.7"/></svg>
+        </span>
+        <h3>오전 출발, 해 질 녘 마무리</h3>
+        <p>하루 나들이는 욕심내지 않는 것이 제일이에요. 오전에 가볍게 출발해 한 곳을 천천히 걷고, 해 질 무렵의 풍경으로 하루를 닫아 보세요.</p>
+      </article>
+
+      <article class="tip-card reveal">
+        <span class="tip-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M5 9.5h14l-1 10a2 2 0 0 1-2 1.8H8a2 2 0 0 1-2-1.8l-1-10Z"/><path d="M9 9.5V7a3 3 0 0 1 6 0v2.5"/></svg>
+        </span>
+        <h3>가벼운 준비물 체크</h3>
+        <ul class="check-list">
+          <li>편한 신발</li>
+          <li>물 한 병</li>
+          <li>얇은 겉옷</li>
+          <li>양산 또는 우산</li>
+          <li>여행 수첩과 펜</li>
+        </ul>
+      </article>
+
+      <article class="tip-card reveal">
+        <span class="tip-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M5 9h11v5.5a4.5 4.5 0 0 1-4.5 4.5h-2A4.5 4.5 0 0 1 5 14.5V9Z"/><path d="M16 10.5h1.6a2.6 2.6 0 0 1 0 5.2H16"/><path d="M8.5 5.5c-.8-1 .8-1.8 0-3M11.5 5.5c-.8-1 .8-1.8 0-3"/></svg>
+        </span>
+        <h3>따뜻한 차 한 잔의 여유</h3>
+        <p>걷다가 지치면 창가 자리가 있는 찻집에서 쉬어 가세요. 따뜻한 차 한 잔이면 남은 길도 다시 반짝일 만큼 여유가 생긴답니다.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 이달의 안내 ================= -->
+<section class="section section--notice" id="notice">
+  <div class="container">
+    <div class="notice-card reveal">
+      <span class="tape" aria-hidden="true"></span>
+      <div class="notice-head">
+        <div>
+          <span class="eyebrow">이달의 안내</span>
+          <h2>12월, 겨울 산책 안내</h2>
+        </div>
+        <span class="notice-month">2026. 12.</span>
+      </div>
+
+      <div class="notice-grid">
+        <div class="notice-col">
+          <h3>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>
+            이달의 길
+          </h3>
+          <ul>
+            <li><span class="date">12월 · 김해</span><span>호숫가 겨울 산책 — 해 질 무렵 노을이 가장 고요해요.</span></li>
+            <li><span class="date">바람 부는 날</span><span>얇은 장갑과 목도리, 따뜻한 차 한 잔을 챙겨요.</span></li>
+            <li><span class="date">해 질 녘</span><span>해가 짧은 계절이니 산책은 조금 일찍 시작해요.</span></li>
+          </ul>
+        </div>
+        <div class="notice-col">
+          <h3>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4a5 5 0 0 0-5 5v4l-1.8 3h13.6L17 13V9a5 5 0 0 0-5-5Z"/><path d="M10 19.5a2 2 0 0 0 4 0"/></svg>
+            알아 두세요
+          </h3>
+          <ul class="dot-list">
+            <li>이 페이지의 소개는 감성 안내 예시예요. 실제 운영시간·입장료·주차 정보는 방문 전에 공식 안내에서 확인해 주세요.</li>
+            <li>꽃과 억새는 꺾지 않고, 다른 분의 산책을 방해하지 않도록 조용히 걸어요.</li>
+            <li>쓰레기는 되가져가고, 주차는 지정된 곳에 해요.</li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="notice-meta"><span aria-hidden="true">✎</span> 이 안내 박스는 매달 새 소식으로 바뀌는 곳이에요. (월 관리 구역)</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 경남 한눈에 보기 (지도) ================= -->
+<section class="section" id="map">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">경남 한눈에 보기</span>
+      <h2>네 곳의 자리를 간단한 지도로</h2>
+      <p class="section-lead">창원·통영·밀양·김해가 경남 어디쯤에 있는지 간단한 일러스트로 표시했어요.</p>
+    </div>
+
+    <div class="map-layout reveal">
+      <div class="map-card">
+        <svg class="map-svg" viewBox="0 0 560 440" role="img" aria-label="경남 간단 지도 일러스트: 봄 창원, 여름 통영, 가을 밀양, 겨울 김해의 위치 표시">
+          <defs>
+            <linearGradient id="seaGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#EAF3F6"/>
+              <stop offset="1" stop-color="#DCEAEF"/>
+            </linearGradient>
+            <linearGradient id="landGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#FFFFFF"/>
+              <stop offset="1" stop-color="#F2F7F9"/>
+            </linearGradient>
+          </defs>
+
+          <rect width="560" height="440" fill="url(#seaGrad)"/>
+
+          <!-- 바다 물결 장식 -->
+          <g fill="none" stroke="#C6DCE4" stroke-width="2" stroke-linecap="round" opacity=".85">
+            <path d="M398 396 q10 -7 20 0 t20 0 t20 0"/>
+            <path d="M420 412 q10 -7 20 0 t20 0 t20 0"/>
+            <path d="M60 386 q10 -7 20 0 t20 0 t20 0"/>
+            <path d="M232 398 q10 -7 20 0 t20 0"/>
+            <path d="M486 330 q8 -6 16 0 t16 0"/>
+          </g>
+
+          <!-- 해무/구름 장식 -->
+          <g fill="#FFFFFF" opacity=".75">
+            <ellipse cx="94" cy="44" rx="34" ry="11"/>
+            <ellipse cx="118" cy="36" rx="24" ry="10"/>
+            <ellipse cx="470" cy="382" rx="30" ry="10"/>
+          </g>
+
+          <!-- 경남 본토 실루엣 -->
+          <path d="M96 124 C100 90 128 64 166 56 C206 46 246 60 286 70 C322 58 362 62 398 82 C438 96 472 126 494 162 C512 190 520 222 510 244 C500 262 478 266 458 258 C438 250 424 252 414 264 C402 278 384 288 362 290 C342 292 322 292 312 304 C300 320 300 336 286 340 C272 344 262 330 256 316 C248 298 228 292 206 294 C186 296 168 304 148 312 C128 320 104 320 94 302 C86 286 80 264 74 240 C68 206 70 166 96 124 Z" fill="url(#landGrad)" stroke="#C3D5DD" stroke-width="2.5" stroke-linejoin="round"/>
+
+          <!-- 남해 섬 -->
+          <path d="M108 342 C106 326 122 318 140 322 C158 326 166 340 158 354 C148 366 126 368 114 358 C108 352 108 348 108 342 Z" fill="#E7EFF2" stroke="#C3D5DD" stroke-width="2"/>
+          <!-- 거제 섬 -->
+          <path d="M326 316 C330 302 352 298 372 304 C392 310 398 326 388 340 C376 352 348 352 334 342 C324 334 322 324 326 316 Z" fill="#E7EFF2" stroke="#C3D5DD" stroke-width="2"/>
+          <!-- 통영 앞 작은 섬들 -->
+          <g fill="#E7EFF2" stroke="#C3D5DD" stroke-width="1.6">
+            <ellipse cx="306" cy="354" rx="9" ry="6"/>
+            <ellipse cx="270" cy="344" rx="7" ry="5"/>
+            <ellipse cx="326" cy="366" rx="5" ry="4"/>
+            <ellipse cx="236" cy="346" rx="8" ry="5"/>
+          </g>
+
+          <!-- 산 · 나무 장식 -->
+          <g fill="none" stroke="#CFE0E2" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M126 240 l14 -16 l14 16"/>
+            <path d="M150 246 l10 -12 l10 12"/>
+            <path d="M196 130 l12 -14 l12 14"/>
+            <path d="M292 250 l11 -13 l11 13"/>
+            <path d="M430 130 l11 -13 l11 13"/>
+            <path d="M446 140 l8 -10 l8 10"/>
+          </g>
+          <g fill="#BFD6D2">
+            <circle cx="226" cy="182" r="3.2"/>
+            <circle cx="170" cy="208" r="2.6"/>
+            <circle cx="446" cy="206" r="3"/>
+            <circle cx="300" cy="118" r="2.6"/>
+          </g>
+
+          <!-- 나침반 -->
+          <g transform="translate(510 46)">
+            <circle r="17" fill="#FFFFFF" stroke="#C3D5DD" stroke-width="1.6"/>
+            <path d="M0 -11 L4.5 5 L0 2 L-4.5 5 Z" fill="#284654"/>
+            <text x="0" y="-21" text-anchor="middle" font-size="11" font-weight="700" fill="#284654">N</text>
+          </g>
+
+          <!-- 바다 이름 -->
+          <text x="476" y="422" text-anchor="middle" font-size="14" font-weight="700" letter-spacing="6" fill="#8FB0BC">남 해</text>
+
+          <!-- 위치 점 + 이름표 -->
+          <!-- 봄 · 창원 -->
+          <g>
+            <circle cx="363" cy="225" r="11" fill="#FFFFFF"/>
+            <circle cx="363" cy="225" r="6" fill="#C87A6B"/>
+            <rect x="327" y="242" width="72" height="26" rx="13" fill="#FFFFFF" stroke="#EDD3CA" stroke-width="1.4"/>
+            <text x="363" y="259" text-anchor="middle" font-size="12.5" font-weight="700" fill="#8E4E3F">봄 · 창원</text>
+          </g>
+          <!-- 여름 · 통영 -->
+          <g>
+            <path d="M289 330 L272 352" stroke="#8FB0BC" stroke-width="1.4" stroke-linecap="round"/>
+            <circle cx="289" cy="328" r="11" fill="#FFFFFF"/>
+            <circle cx="289" cy="328" r="6" fill="#3E7C93"/>
+            <rect x="196" y="352" width="76" height="26" rx="13" fill="#FFFFFF" stroke="#C9DEE6" stroke-width="1.4"/>
+            <text x="234" y="369" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2A5A6C">여름 · 통영</text>
+          </g>
+          <!-- 가을 · 밀양 -->
+          <g>
+            <circle cx="383" cy="152" r="11" fill="#FFFFFF"/>
+            <circle cx="383" cy="152" r="6" fill="#C49A55"/>
+            <rect x="396" y="118" width="72" height="26" rx="13" fill="#FFFFFF" stroke="#E8D7B8" stroke-width="1.4"/>
+            <text x="432" y="135" text-anchor="middle" font-size="12.5" font-weight="700" fill="#87652A">가을 · 밀양</text>
+          </g>
+          <!-- 겨울 · 김해 -->
+          <g>
+            <circle cx="421" cy="225" r="11" fill="#FFFFFF"/>
+            <circle cx="421" cy="225" r="6" fill="#5B7E92"/>
+            <rect x="388" y="178" width="72" height="26" rx="13" fill="#FFFFFF" stroke="#CDDDE6" stroke-width="1.4"/>
+            <text x="424" y="195" text-anchor="middle" font-size="12.5" font-weight="700" fill="#34586A">겨울 · 김해</text>
+          </g>
+        </svg>
+        <p class="map-caption">※ 실제 지도가 아닌, 위치를 이해하기 쉽게 만든 간단한 일러스트예요.</p>
+      </div>
+
+      <aside class="map-legend" aria-label="네 곳 안내">
+        <h3>네 곳, 이렇게 이어져요</h3>
+        <ul>
+          <li class="lg lg--spring"><i aria-hidden="true"></i><div><strong>봄 · 창원</strong><span>벚꽃이 눈처럼 내리는 산책길</span></div></li>
+          <li class="lg lg--summer"><i aria-hidden="true"></i><div><strong>여름 · 통영</strong><span>푸른 바다와 섬을 품은 항구 길</span></div></li>
+          <li class="lg lg--autumn"><i aria-hidden="true"></i><div><strong>가을 · 밀양</strong><span>노을빛 억새와 고즈넉한 누각 길</span></div></li>
+          <li class="lg lg--winter"><i aria-hidden="true"></i><div><strong>겨울 · 김해</strong><span>차분한 호숫가와 따뜻한 찻집 산책</span></div></li>
+        </ul>
+        <p class="legend-note">계절이 바뀔 때마다, 한 곳씩 천천히 걸어 보세요.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ================= 푸터 ================= -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="f-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" focusable="false">
+          <circle cx="20" cy="20" r="20" fill="#284654"/>
+          <circle cx="26" cy="13" r="5" fill="#EBC4B8"/>
+          <path d="M7 30 C 12 22, 17 26, 21 20 S 29 16, 33 10" fill="none" stroke="#F7E4DD" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="1 4.6"/>
+          <circle cx="8" cy="31" r="2.4" fill="#C87A6B"/>
+        </svg>
+      </span>
+      <div><strong>마음 머문 길</strong><p>계절이 바뀔 때마다, 천천히 걷고 싶은 경남 네 곳</p></div>
+    </div>
+    <nav class="footer-nav" aria-label="바닥글 메뉴">
+      <a href="#spots">사계절 네 곳</a>
+      <a href="#tips">나들이 팁</a>
+      <a href="#notice">이달의 안내</a>
+      <a href="#map">경남 지도</a>
+      <a href="../studio/index.html">만든 곳 · 오케이썬 웹 스튜디오</a>
+      <a href="../index.html">포트폴리오 목록</a>
+    </nav>
+    <p class="footer-copy">© 마음 머문 길 (포트폴리오 샘플 예시) · 이 페이지는 가상의 여행 안내 페이지를 예시로 만든 샘플입니다.</p>
+  </div>
+</footer>
+
+<script src="app.js" defer></script>
+</body>
+</html>
