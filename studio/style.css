@@ -155,6 +155,7 @@ img,svg,video,iframe{max-width:100%;}
 .portfolio-grid > .reveal:nth-child(3),
 .record-grid > .reveal:nth-child(3){transition-delay:.16s;}
 .portfolio-grid > .reveal:nth-child(4){transition-delay:.24s;}
+.portfolio-grid > .reveal:nth-child(5){transition-delay:.3s;}
 
 /* ---------- 헤더 ---------- */
 .site-header{
@@ -824,6 +825,7 @@ img,svg,video,iframe{max-width:100%;}
 .pv--flower{background:linear-gradient(150deg,#fdf3ec 0%, #f8e4da 55%, #f4eae1 100%);}
 .pv--cafe{background:linear-gradient(150deg,#fdf8f1 0%, #f7e8d6 55%, #f2e5d0 100%);}
 .pv--bistro{background:linear-gradient(150deg,#fbf8f1 0%, #eee9db 55%, #e2e7da 100%);}
+.pv--bakery{background:linear-gradient(150deg,#fdf8ef 0%, #f8ead4 55%, #f1dfc2 100%);}
 .pv-nav{
   display:flex;
   align-items:center;
@@ -844,7 +846,8 @@ img,svg,video,iframe{max-width:100%;}
   line-height:1;
 }
 .pv-brand--cafe,
-.pv-brand--bistro{
+.pv-brand--bistro,
+.pv-brand--bakery{
   width:auto;
   height:auto;
   background:none;
@@ -857,6 +860,7 @@ img,svg,video,iframe{max-width:100%;}
 }
 .pv-brand--cafe{color:#9c6a42;}
 .pv-brand--bistro{color:#2f3b32;}
+.pv-brand--bakery{color:#7d521e;}
 .pv-menu{display:flex;gap:5px;}
 .pv-menu i{display:block;width:18px;height:4px;border-radius:99px;background:rgba(117,73,47,.25);}
 .pv-hero{
@@ -886,6 +890,7 @@ img,svg,video,iframe{max-width:100%;}
 .pv-chip--blush{background:#f6d7ca;}
 .pv-chip--caramel{background:#ecd6b8;}
 .pv-chip--straw{background:#e6dcc6;}
+.pv-chip--butter{background:#f1dfc0;}
 .pv-line{display:block;height:5px;border-radius:99px;background:rgba(90,78,68,.22);margin-bottom:5px;}
 .pv-line.w80{width:82%;}
 .pv-line.w60{width:60%;}
@@ -895,6 +900,7 @@ img,svg,video,iframe{max-width:100%;}
 .pv-btn--blush{background:#c98c74;}
 .pv-btn--caramel{background:#b98256;}
 .pv-btn--pine{background:#2f3b32;}
+.pv-btn--gold{background:#c48a3e;}
 .pv--cafe .pv-menu i{background:rgba(125,82,50,.25);}
 .pv--cafe .pv-line{background:rgba(92,76,64,.2);}
 .pv--cafe .pv-art{background:rgba(255,253,250,.66);}
@@ -903,6 +909,13 @@ img,svg,video,iframe{max-width:100%;}
 .pv--bistro .pv-line{background:rgba(47,59,50,.2);}
 .pv--bistro .pv-art{background:rgba(255,253,248,.62);}
 .pv--bistro .pv-row span{background:rgba(255,253,248,.66);border-color:rgba(224,211,186,.82);}
+.pv--bakery .pv-menu i{background:rgba(67,47,33,.24);}
+.pv--bakery .pv-line{background:rgba(67,47,33,.18);}
+.pv--bakery .pv-art{background:rgba(255,253,249,.68);}
+.pv--bakery .pv-row span{background:rgba(255,253,249,.68);border-color:rgba(238,224,205,.82);}
+/* 5개 카드: 데스크톱(2열)에서는 마지막 카드를 가운데에,
+   한 줄 정렬(1024px 이하)에서는 다른 카드와 같은 너비로 */
+.portfolio-grid > .work-card:nth-child(5){grid-column:1 / -1;justify-self:center;width:calc(50% - 13px);}
 .pv-art{
   border-radius:12px;
   padding:6px;
@@ -1278,6 +1291,7 @@ img,svg,video,iframe{max-width:100%;}
   .pricing-grid > *,
   .portfolio-grid > *,
   .record-grid > *{min-width:0;max-width:100%;}
+  .portfolio-grid > .work-card:nth-child(5){grid-column:auto;justify-self:stretch;width:auto;}
   .contact-panel{grid-template-columns:1fr;gap:30px;padding:42px 34px;}
   .contact-card{max-width:440px;width:100%;}
 
