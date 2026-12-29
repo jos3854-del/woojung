@@ -609,7 +609,60 @@ img,svg,video,iframe{max-width:100%;}
   flex:none;
 }
 
-/* ---------- 요금표 ---------- */
+/* ---------- 제작 · 월 관리 안내 ---------- */
+.pricing-quote{
+  position:relative;
+  max-width:920px;
+  margin:0 auto 26px;
+  padding:34px 30px 32px;
+  background:var(--white);
+  border:1px solid var(--cream-200);
+  border-radius:var(--radius-lg);
+  box-shadow:var(--shadow-card);
+  text-align:center;
+  overflow:hidden;
+}
+.pricing-quote::before{
+  content:"";
+  position:absolute;
+  top:0;
+  left:50%;
+  transform:translateX(-50%);
+  width:72px;
+  height:4px;
+  border-radius:0 0 4px 4px;
+  background:linear-gradient(90deg,var(--cream-300),var(--terra-500) 50%,var(--sage-400));
+}
+.pricing-quote::after{
+  content:"";
+  position:absolute;
+  right:-70px;
+  bottom:-90px;
+  width:170px;
+  height:170px;
+  border-radius:50%;
+  background:radial-gradient(circle,rgba(235,216,198,.55),rgba(235,216,198,0) 70%);
+  pointer-events:none;
+}
+.pricing-quote p{
+  position:relative;
+  z-index:1;
+  font-family:var(--font-serif);
+  font-weight:700;
+  letter-spacing:-.01em;
+  line-height:1.6;
+  word-break:keep-all;
+  text-wrap:balance;
+}
+.pricing-quote-main{
+  font-size:clamp(1.18rem, 2.8vw, 1.62rem);
+  color:var(--terra-800);
+}
+.pricing-quote-sub{
+  margin-top:10px;
+  font-size:clamp(1rem, 2.1vw, 1.22rem);
+  color:var(--sage-700);
+}
 .pricing-grid{
   display:grid;
   grid-template-columns:repeat(2,minmax(0,1fr));
@@ -648,16 +701,7 @@ img,svg,video,iframe{max-width:100%;}
   letter-spacing:-.02em;
   line-height:1.4;
 }
-.plan-price{
-  margin:14px 0 0;
-  font-family:var(--font-num);
-  font-size:clamp(2rem, 4.4vw, 2.6rem);
-  font-weight:700;
-  letter-spacing:-.02em;
-  color:var(--terra-700);
-  line-height:1.15;
-}
-.plan-sub{margin:6px 0 0;font-size:.85rem;color:var(--ink-muted);}
+.plan-sub{margin:8px 0 0;font-size:.85rem;color:var(--ink-muted);}
 .plan-desc{margin:14px 0 0;font-size:.93rem;color:var(--ink-soft);line-height:1.72;}
 .plan-list{
   list-style:none;
@@ -700,7 +744,6 @@ img,svg,video,iframe{max-width:100%;}
 }
 .plan--feature .plan-tag{background:rgba(255,255,255,.16);color:#f6f1e4;}
 .plan--feature h3{color:#fbf8f1;}
-.plan--feature .plan-price{color:#f8f1e2;}
 .plan--feature .plan-sub,
 .plan--feature .plan-desc,
 .plan--feature .plan-list{color:#dbe5db;}
@@ -1270,6 +1313,7 @@ img,svg,video,iframe{max-width:100%;}
   .pv-btn{height:14px;margin-top:6px;}
   .pv-copy strong{margin-bottom:6px;}
 
+  .pricing-quote{padding:28px 20px 26px;}
   .plan{padding:28px 22px 26px;}
   .contact-panel{padding:34px 22px 28px;border-radius:26px;}
   .contact-main h2{font-size:1.42rem;}
