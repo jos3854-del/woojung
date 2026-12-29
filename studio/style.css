@@ -860,7 +860,7 @@ img,svg,video,iframe{max-width:100%;}
 }
 .pv-brand--cafe{color:#9c6a42;}
 .pv-brand--bistro{color:#2f3b32;}
-.pv-brand--bakery{color:#7d521e;}
+.pv-brand--bakery{color:#7d521e;font-size:.66rem;}
 .pv-menu{display:flex;gap:5px;}
 .pv-menu i{display:block;width:18px;height:4px;border-radius:99px;background:rgba(117,73,47,.25);}
 .pv-hero{
