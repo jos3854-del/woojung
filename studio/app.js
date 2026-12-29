@@ -74,4 +74,49 @@
   Array.prototype.forEach.call(document.querySelectorAll('[data-year]'), function (el) {
     el.textContent = String(new Date().getFullYear());
   });
+
+  /* 5) 추천 대상 카드(01~06) → 해당 샘플로 부드럽게 이동하고, 도착한 카드를 1.2초 반짝임 */
+  var pendingTarget = null;
+  var pendingTimer = null;
+  var flashTimers = (typeof WeakMap === 'function') ? new WeakMap() : null;
+
+  function flashCard(target) {
+    if (!target) return;
+    target.classList.add('is-hit');
+    /* 같은 카드를 다시 눌러도 반짝임이 처음부터 다시 보이도록 */
+    target.style.animation = 'none';
+    void target.offsetWidth;
+    target.style.animation = '';
+    if (flashTimers) {
+      window.clearTimeout(flashTimers.get(target));
+      flashTimers.set(target, window.setTimeout(function () {
+        target.classList.remove('is-hit');
+      }, 1400));
+    }
+  }
+
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest) return;
+    var link = e.target.closest('a.aud-card[href^="#work-"]');
+    if (!link) return;
+    var target = document.getElementById(link.getAttribute('href').slice(1));
+    if (!target) return;
+    pendingTarget = target;
+    window.clearTimeout(pendingTimer);
+    /* 스크롤이 도착한 뒤에 반짝임이 보이도록 (scrollend 우선, 아니면 0.9초 뒤) */
+    pendingTimer = window.setTimeout(function () {
+      if (pendingTarget === target) {
+        pendingTarget = null;
+        flashCard(target);
+      }
+    }, 900);
+  });
+
+  window.addEventListener('scrollend', function () {
+    if (!pendingTarget) return;
+    var target = pendingTarget;
+    pendingTarget = null;
+    window.clearTimeout(pendingTimer);
+    flashCard(target);
+  }, { passive: true });
 })();

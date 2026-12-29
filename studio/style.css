@@ -43,11 +43,15 @@
 
 html{
   scroll-behavior:smooth;
-  scroll-padding-top:calc(var(--header-h) + 16px);
   -webkit-text-size-adjust:100%;
   max-width:100%;
   overflow-x:hidden;
   overflow-x:clip;
+}
+
+/* 상단 고정 헤더(72px)에 가리지 않도록 앵커·점프 대상의 스크롤 여백 — 헤더 높이 + 24px = 96px */
+#main, #top, section[id], .work-card[id], .record-card[id]{
+  scroll-margin-top:calc(var(--header-h) + 24px);
 }
 
 body{
@@ -155,6 +159,8 @@ img,svg,video,iframe{max-width:100%;}
 .portfolio-grid > .reveal:nth-child(3),
 .record-grid > .reveal:nth-child(3){transition-delay:.16s;}
 .card-grid > .reveal:nth-child(4){transition-delay:.24s;}
+.card-grid > .reveal:nth-child(5){transition-delay:.3s;}
+.card-grid > .reveal:nth-child(6){transition-delay:.36s;}
 .portfolio-grid > .reveal:nth-child(4){transition-delay:.24s;}
 .portfolio-grid > .reveal:nth-child(5){transition-delay:.3s;}
 .portfolio-grid > .reveal:nth-child(6){transition-delay:.36s;}
@@ -552,12 +558,21 @@ img,svg,video,iframe{max-width:100%;}
   border-radius:var(--radius-lg);
   padding:30px 26px 28px;
   box-shadow:var(--shadow-card);
-  transition:transform .25s ease, box-shadow .25s ease;
+  color:inherit;
+  text-decoration:none;
+  cursor:pointer;
+  -webkit-tap-highlight-color:rgba(174,113,70,.12);
+  transition:transform .25s ease, box-shadow .25s ease, border-color .25s ease;
   overflow:hidden;
 }
 .aud-card:hover{
   transform:translateY(-4px);
   box-shadow:0 24px 42px -22px rgba(95,60,39,.4);
+  border-color:var(--cream-300);
+}
+.aud-card:focus-visible{
+  outline:3px solid var(--terra-500);
+  outline-offset:4px;
 }
 .aud-num{
   position:absolute;
@@ -584,6 +599,17 @@ img,svg,video,iframe{max-width:100%;}
 .ico-sage{background:var(--sage-100);color:var(--sage-700);}
 .ico-butter{background:#fbf1d9;color:#96681f;}
 .ico-rose{background:#fae7e2;color:#a85f50;}
+.ico-blush{background:#f7e4ec;color:#9c5a7a;}
+.ico-cocoa{background:#ece2d7;color:#6b4832;}
+.aud-kicker{
+  display:block;
+  margin:0 0 4px;
+  font-size:.78rem;
+  font-weight:700;
+  letter-spacing:.02em;
+  line-height:1.5;
+  color:var(--terra-600);
+}
 .aud-card h3{
   margin:0 0 8px;
   font-size:1.18rem;
@@ -624,6 +650,26 @@ img,svg,video,iframe{max-width:100%;}
   color:var(--ink-muted);
   line-height:1.55;
 }
+/* 카드 하단 '아래 샘플 보기 ↓' 안내 */
+.aud-more{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  align-self:flex-start;
+  margin-top:14px;
+  padding:6px 12px 6px 13px;
+  border-radius:99px;
+  background:var(--cream-50);
+  border:1px solid var(--cream-200);
+  color:var(--terra-700);
+  font-size:.8rem;
+  font-weight:700;
+  line-height:1.4;
+  transition:background-color .25s ease, border-color .25s ease, color .25s ease;
+}
+.aud-more-arrow{display:inline-block; transition:transform .25s ease;}
+.aud-card:hover .aud-more{background:var(--cream-100); border-color:var(--cream-300); color:var(--terra-800);}
+.aud-card:hover .aud-more-arrow{transform:translateY(2px);}
 
 /* ---------- 제작 · 월 관리 안내 ---------- */
 .pricing-quote{
@@ -805,6 +851,17 @@ img,svg,video,iframe{max-width:100%;}
   transform:translateY(-4px);
   box-shadow:0 28px 48px -24px rgba(95,60,39,.42);
 }
+/* 앵커로 도착한 대상 카드가 1.2초쯤 은은하게 반짝이는 테두리 강조 */
+@keyframes target-flash{
+  0%{box-shadow:0 0 0 0 rgba(174,113,70,0), var(--shadow-card); border-color:var(--line);}
+  18%{box-shadow:0 0 0 5px rgba(174,113,70,.34), 0 24px 44px -22px rgba(95,60,39,.4); border-color:var(--terra-500);}
+  55%{box-shadow:0 0 0 5px rgba(174,113,70,.16), var(--shadow-card); border-color:var(--terra-400);}
+  100%{box-shadow:0 0 0 0 rgba(174,113,70,0), var(--shadow-card); border-color:var(--line);}
+}
+.work-card:target,
+.record-card:target,
+.work-card.is-hit,
+.record-card.is-hit{animation:target-flash 1.2s ease-out 1;}
 .work-preview{
   position:relative;
   display:block;
@@ -1724,6 +1781,12 @@ img,svg,video,iframe{max-width:100%;}
   .has-io .reveal{opacity:1;transform:none;transition:none;}
   .pulse::after{animation:none;}
   .btn:hover, .aud-card:hover, .work-card:hover{transform:none;}
+  .work-card:target, .record-card:target, .work-card.is-hit, .record-card.is-hit{
+    animation:none;
+    border-color:var(--terra-500);
+    box-shadow:0 0 0 4px rgba(174,113,70,.22), var(--shadow-card);
+  }
+  .aud-more-arrow, .aud-card:hover .aud-more-arrow{transform:none;}
 }
 
 /* ---------- 인쇄 ---------- */
