@@ -953,6 +953,68 @@ img,svg,video,iframe{max-width:100%;}
 }
 .record-links .text-link{margin-top:0;}
 
+/* 그림책 · 시집 6권 목록 (세로 정렬, 좁은 화면에서도 넘침 없음) */
+.book-list{
+  list-style:none;
+  margin:0;
+  padding:0;
+  display:flex;
+  flex-direction:column;
+  border-top:1px solid var(--line);
+  max-width:100%;
+}
+.book-list li{
+  border-bottom:1px solid var(--line);
+  min-width:0;
+}
+.book-link{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  padding:9px 2px;
+  color:var(--ink);
+  text-decoration:none;
+  font-size:.9rem;
+  font-weight:700;
+  line-height:1.45;
+  border-radius:8px;
+  transition:color .2s ease, background-color .2s ease;
+}
+.book-link:hover{color:var(--terra-800);background:var(--cream-50);}
+.book-num{
+  flex:0 0 auto;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  width:22px;
+  height:22px;
+  border-radius:999px;
+  background:var(--cream-100);
+  color:var(--terra-700);
+  font-family:var(--font-num);
+  font-size:.72rem;
+  font-weight:700;
+  line-height:1;
+}
+.book-title{
+  flex:1 1 auto;
+  min-width:0;
+  overflow-wrap:anywhere;
+  word-break:keep-all;
+}
+.book-note{
+  font-weight:500;
+  color:var(--ink-muted);
+  font-size:.8rem;
+  white-space:nowrap;
+}
+.book-arrow{
+  flex:0 0 auto;
+  color:var(--terra-600);
+  font-size:.86rem;
+  font-weight:700;
+}
+
 /* ---------- 문의하기 안내 ---------- */
 .contact-panel{
   position:relative;
