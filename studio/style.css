@@ -152,7 +152,9 @@ img,svg,video,iframe{max-width:100%;}
 .portfolio-grid > .reveal:nth-child(2),
 .record-grid > .reveal:nth-child(2){transition-delay:.08s;}
 .card-grid > .reveal:nth-child(3),
+.portfolio-grid > .reveal:nth-child(3),
 .record-grid > .reveal:nth-child(3){transition-delay:.16s;}
+.portfolio-grid > .reveal:nth-child(4){transition-delay:.24s;}
 
 /* ---------- 헤더 ---------- */
 .site-header{
@@ -820,6 +822,8 @@ img,svg,video,iframe{max-width:100%;}
 }
 .pv--care{background:linear-gradient(150deg,#faf3ea 0%, #f4e6d5 55%, #e7eee7 100%);}
 .pv--flower{background:linear-gradient(150deg,#fdf3ec 0%, #f8e4da 55%, #f4eae1 100%);}
+.pv--cafe{background:linear-gradient(150deg,#fdf8f1 0%, #f7e8d6 55%, #f2e5d0 100%);}
+.pv--bistro{background:linear-gradient(150deg,#fbf8f1 0%, #eee9db 55%, #e2e7da 100%);}
 .pv-nav{
   display:flex;
   align-items:center;
@@ -839,6 +843,20 @@ img,svg,video,iframe{max-width:100%;}
   letter-spacing:.02em;
   line-height:1;
 }
+.pv-brand--cafe,
+.pv-brand--bistro{
+  width:auto;
+  height:auto;
+  background:none;
+  border-radius:0;
+  font-family:var(--font-serif);
+  font-weight:700;
+  font-size:.8rem;
+  letter-spacing:.02em;
+  line-height:1;
+}
+.pv-brand--cafe{color:#9c6a42;}
+.pv-brand--bistro{color:#2f3b32;}
 .pv-menu{display:flex;gap:5px;}
 .pv-menu i{display:block;width:18px;height:4px;border-radius:99px;background:rgba(117,73,47,.25);}
 .pv-hero{
@@ -866,6 +884,8 @@ img,svg,video,iframe{max-width:100%;}
 }
 .pv-chip{display:block;width:58px;height:10px;border-radius:99px;background:#f0dcc7;margin-bottom:8px;}
 .pv-chip--blush{background:#f6d7ca;}
+.pv-chip--caramel{background:#ecd6b8;}
+.pv-chip--straw{background:#e6dcc6;}
 .pv-line{display:block;height:5px;border-radius:99px;background:rgba(90,78,68,.22);margin-bottom:5px;}
 .pv-line.w80{width:82%;}
 .pv-line.w60{width:60%;}
@@ -873,6 +893,16 @@ img,svg,video,iframe{max-width:100%;}
 .pv-line.w90{width:90%;}
 .pv-btn{display:block;width:56px;height:16px;border-radius:7px;background:var(--terra-600);margin-top:8px;}
 .pv-btn--blush{background:#c98c74;}
+.pv-btn--caramel{background:#b98256;}
+.pv-btn--pine{background:#2f3b32;}
+.pv--cafe .pv-menu i{background:rgba(125,82,50,.25);}
+.pv--cafe .pv-line{background:rgba(92,76,64,.2);}
+.pv--cafe .pv-art{background:rgba(255,253,250,.66);}
+.pv--cafe .pv-row span{background:rgba(255,253,250,.66);border-color:rgba(236,223,208,.82);}
+.pv--bistro .pv-menu i{background:rgba(47,59,50,.24);}
+.pv--bistro .pv-line{background:rgba(47,59,50,.2);}
+.pv--bistro .pv-art{background:rgba(255,253,248,.62);}
+.pv--bistro .pv-row span{background:rgba(255,253,248,.66);border-color:rgba(224,211,186,.82);}
 .pv-art{
   border-radius:12px;
   padding:6px;
