@@ -1797,3 +1797,312 @@ img,svg,video,iframe{max-width:100%;}
   .section{padding:28px 0;}
   body{background:#fff;}
 }
+
+/* =====================================================================
+   시안 D — 🌈 맑은 봄날 (vivid) 색감 테마 · 2026-12-30 라이브 적용
+   노랑(#ffd447/#f0b429) · 연두(#6ab04c) · 하늘(#1e7fb8/#2f97d1) · 연분홍(#e67396)
+   미리보기(work/studio_palette_preview/D_vivid/palette.css)에서 확정된 색감 규칙을
+   이 파일 끝에 그대로 병합했다. 미리보기 전용 두 줄(.has-io .reveal / html scroll-behavior)은 제외.
+   카드 모서리·여백·글자 크기·문구는 위쪽 원본 규칙 그대로 두고 색·테두리·그림자·띠만 바꾼다.
+   ===================================================================== */
+
+:root{
+  /* 연두 크림 · 맑은 화이트 */
+  --cream-50:#f7fbf2;
+  --cream-100:#eef7e6;
+  --cream-200:#d9ecc9;
+  --cream-300:#bfe3a8;
+  /* 하늘 블루 (기본 포인트: 버튼·링크) */
+  --terra-400:#2f97d1;
+  --terra-500:#1c79b0;
+  --terra-600:#1b6fa0;
+  --terra-700:#14577e;
+  --terra-800:#104868;
+  --terra-900:#0d3a54;
+  /* 해바라기 옐로우 */
+  --sage-50:#fffdf2;
+  --sage-100:#fff7d6;
+  --sage-200:#ffefb3;
+  --sage-300:#ffe27a;
+  --sage-400:#ffd447;
+  --sage-500:#f0b429;
+  --sage-600:#cf9615;
+  --sage-700:#8a5a05;
+  --sage-800:#6d4704;
+  --ink:#1f3340;
+  --ink-soft:#3d5464;
+  --ink-muted:#526878;
+  --line:#d3e5ee;
+  --paper:#fbfdf8;
+  --white:#ffffff;
+  --shadow-card:0 16px 32px -18px rgba(31,51,64,.18);
+  --shadow-soft:0 22px 44px -22px rgba(31,51,64,.24);
+  /* 시안 D 4색 */
+  --d-yellow:#f0b429;
+  --d-yellow-bright:#ffd447;
+  --d-yellow-deep:#8a5a05;
+  --d-yellow-tint:#fff3cc;
+  --d-green:#6ab04c;
+  --d-green-deep:#2e7340;
+  --d-green-tint:#e6f4dc;
+  --d-sky:#2f97d1;
+  --d-sky-deep:#1b6fa0;
+  --d-sky-btn:#1c79b0;   /* 흰 글씨 대비 4.76:1 (#1e7fb8은 4.39:1이라 살짝 진하게) */
+  --d-sky-tint:#e1f1fb;
+  --d-pink:#e67396;
+  --d-pink-deep:#b23a63;
+  --d-pink-btn:#c2456c;  /* 흰 글씨 대비 4.81:1 */
+  --d-pink-tint:#fdeaf0;
+}
+
+/* ---------- 헤더: 화이트 + 4색 얇은 띠 ---------- */
+.site-header{
+  background:rgba(251,253,248,.97);
+  border-top:4px solid transparent;
+  border-image:linear-gradient(90deg,#ffd447 0%,#6ab04c 34%,#2f97d1 67%,#e67396 100%) 1;
+  border-bottom:1px solid #d9e9dc;
+}
+.site-header.scrolled{
+  background:rgba(251,253,248,.99);
+  border-bottom-color:#bfe3a8;
+  box-shadow:0 10px 26px -20px rgba(31,51,64,.35);
+}
+.brand{color:var(--ink);}
+.brand-text strong{color:var(--ink);}
+.brand-text small{color:var(--d-sky-deep);}
+.brand-mark rect{fill:var(--d-sky-deep);}
+.brand-mark circle{fill:#f2fbff;}
+.brand-mark path{fill:var(--d-yellow-bright);}
+.site-nav a{color:var(--ink-soft);font-weight:600;}
+.site-nav a:hover{color:var(--d-sky-deep);background:var(--d-sky-tint);}
+.site-nav a.nav-cta{background:var(--d-sky-btn);color:#fff;}
+.site-nav a.nav-cta:hover{background:var(--d-sky-deep);color:#fff;}
+
+/* ---------- 히어로: 하늘 → 연두 크림 → 봄 햇살 노랑 → 연분홍 ---------- */
+.hero{
+  background:linear-gradient(125deg,#dff2ff 0%, #e9f8f2 24%, #f5fbeb 46%, #fff9df 72%, #fdebf1 100%);
+  border-bottom:6px solid var(--d-yellow-bright);
+  color:var(--ink);
+}
+.hero::before{background:radial-gradient(circle at 35% 35%, rgba(255,212,71,.75), rgba(255,212,71,0) 70%);}
+.hero::after{background:radial-gradient(circle at 50% 50%, rgba(230,115,150,.30), rgba(230,115,150,0) 70%);}
+.hero h1{color:#1f3340;}
+.hero .hl{
+  color:#1f3340;
+  background:linear-gradient(180deg, transparent 56%, #ffd447 56%, #ffd447 95%, transparent 95%);
+}
+.hero .lead{color:var(--ink-soft);}
+.hero .eyebrow{background:var(--d-sky-btn);color:#fff;}
+.hero .eyebrow::before{background:#ffd447;}
+.hero .btn-primary{background:var(--d-sky-btn);color:#fff;box-shadow:0 16px 30px -14px rgba(28,121,176,.5);}
+.hero .btn-primary:hover{background:var(--d-sky-deep);}
+.hero .btn-ghost{background:#fff;border:1.5px solid var(--d-sky-deep);color:var(--ink);}
+.hero .btn-ghost:hover{background:var(--d-sky-tint);color:var(--ink);}
+.hero .trust-list{color:var(--ink-soft);}
+.hero .trust-list li::before{background:var(--d-yellow-tint);border-color:var(--d-yellow);color:var(--d-yellow-deep);}
+.hero .trust-list li:nth-child(2)::before{background:var(--d-green-tint);border-color:var(--d-green);color:var(--d-green-deep);}
+.hero .trust-list li:nth-child(3)::before{background:var(--d-pink-tint);border-color:var(--d-pink);color:var(--d-pink-deep);}
+
+/* 히어로 목업 */
+.hero .browser-card{background:#fff;border:1.5px solid #bfe3f7;box-shadow:0 34px 60px -26px rgba(31,51,64,.3);}
+.hero .browser-bar{background:var(--d-sky-tint);border-bottom-color:#c6e4f7;}
+.hero .browser-bar .dot:nth-child(1){background:#e67396;}
+.hero .browser-bar .dot:nth-child(2){background:#ffd447;}
+.hero .browser-bar .dot:nth-child(3){background:#6ab04c;}
+.hero .browser-body{background:linear-gradient(180deg,#ffffff,#f7fbf3);}
+.hero .mini-logo,.hero .mini-btn{background:var(--d-sky-btn);}
+.hero .mini-pill{background:var(--d-pink-tint);}
+.hero .mini-art{background:linear-gradient(160deg,#e6f6ff,#f1fae3);}
+.hero .mini-cards span:nth-child(1){background:var(--d-green-tint);border-color:#c8e6b5;}
+.hero .mini-cards span:nth-child(2){background:var(--d-sky-tint);border-color:#bfe3f7;}
+.hero .mini-cards span:nth-child(3){background:var(--d-pink-tint);border-color:#f7c9d8;}
+.hero .float-chip{background:#fff;border:1.5px solid var(--ink);box-shadow:0 20px 36px -16px rgba(31,51,64,.32);}
+.hero .float-chip strong{color:var(--ink);}
+.hero .float-chip small{color:var(--ink-muted);}
+.hero .pulse{background:var(--d-pink);}
+.hero .pulse::after{border-color:#f1a3bd;}
+.hero .chip-ico{background:var(--d-green-tint);color:var(--d-green-deep);}
+
+/* ---------- 공통 ---------- */
+.eyebrow{background:#1f3340;color:#ffffff;}
+.eyebrow::before{background:#ffd447;}
+#record .eyebrow::before{background:#e67396;}
+.section-head h2{color:#1f3340;}
+.section-lead{color:var(--ink-soft);}
+
+/* ---------- 작업 기록: 산뜻한 연두 크림 ---------- */
+.section--sage{
+  background:linear-gradient(180deg,#f0f8e8 0%, #edf7e4 48%, #e6f3da 100%);
+  border-top:1px solid #cfe6bd;
+  border-bottom:1px solid #cfe6bd;
+}
+.record-card{
+  position:relative;
+  background:#fff;
+  border:1.5px solid #d5e9c7;
+  padding-top:34px;
+  box-shadow:0 16px 30px -16px rgba(31,51,64,.16);
+  overflow:hidden;
+}
+.record-card::before{content:"";position:absolute;top:0;left:0;right:0;height:7px;background:var(--d-yellow);}
+.record-card:nth-child(1){border-color:#f3dda0;}
+.record-card:nth-child(2){border-color:#cfe6bd;}
+.record-card:nth-child(3){border-color:#bfe2f5;}
+.record-card:nth-child(1)::before{background:var(--d-yellow);}
+.record-card:nth-child(2)::before{background:var(--d-green);}
+.record-card:nth-child(3)::before{background:var(--d-sky);}
+.record-kicker{color:var(--d-yellow-deep);}
+.record-card:nth-child(2) .record-kicker{color:var(--d-green-deep);}
+.record-card:nth-child(3) .record-kicker{color:var(--d-sky-deep);}
+.record-card h3{color:#1f3340;}
+.record-card p{color:var(--ink-soft);}
+.text-link{color:var(--d-yellow-deep);border-bottom-color:var(--d-yellow);}
+.text-link:hover{color:#6d4704;border-color:var(--d-yellow);}
+.record-card:nth-child(2) .text-link{color:var(--d-green-deep);border-bottom-color:var(--d-green);}
+.record-card:nth-child(2) .text-link:hover{color:#225a31;border-color:var(--d-green);}
+.record-card:nth-child(3) .text-link{color:var(--d-sky-deep);border-bottom-color:var(--d-sky);}
+.record-card:nth-child(3) .text-link:hover{color:#14577e;border-color:var(--d-sky);}
+.book-list{border-top-color:var(--line);}
+.book-list li{border-bottom-color:var(--line);}
+.book-link{color:#1f3340;}
+.book-link:hover{color:#104868;background:var(--d-sky-tint);}
+.book-num{background:var(--d-sky-tint);color:var(--d-sky-deep);}
+/* 책 번호 배지 — 노랑·연두·하늘·연분홍 4색 순환 */
+.book-list li:nth-child(4n+1) .book-num{background:var(--d-yellow-tint);color:var(--d-yellow-deep);}
+.book-list li:nth-child(4n+2) .book-num{background:var(--d-green-tint);color:var(--d-green-deep);}
+.book-list li:nth-child(4n+3) .book-num{background:var(--d-sky-tint);color:var(--d-sky-deep);}
+.book-list li:nth-child(4n+4) .book-num{background:var(--d-pink-tint);color:var(--d-pink-deep);}
+.book-note{color:var(--ink-muted);}
+.book-arrow{color:var(--d-sky-deep);}
+
+/* ---------- 이런 분께 추천해요: 맑은 하늘색 + 4색 카드 리듬 ---------- */
+#for-whom{
+  background:linear-gradient(180deg,#e9f5fd 0%, #e4f3fc 55%, #e0f1fb 100%);
+  border-top:1px solid #c3e2f5;
+  border-bottom:1px solid #c3e2f5;
+}
+#for-whom .eyebrow{background:#1f3340;color:#ffffff;}
+#for-whom .eyebrow::before{background:#ffd447;}
+#for-whom .section-head h2{color:#1f3340;}
+#for-whom .section-lead{color:var(--ink-soft);}
+.aud-card{
+  --c:var(--d-sky);
+  --c-deep:var(--d-sky-deep);
+  --c-pill:var(--d-sky-btn);
+  --c-pill-fg:#ffffff;
+  --c-pill-hover:var(--d-sky-deep);
+  --c-tint:var(--d-sky-tint);
+  background:#fff;
+  border:1.5px solid #cfe6f6;
+  padding-top:36px;
+  box-shadow:0 18px 34px -16px rgba(31,51,64,.16);
+}
+/* 01 연분홍 · 02 하늘 · 03 노랑 · 04 연두 · 05 연분홍 · 06 하늘 */
+.card-grid > .aud-card:nth-child(1),
+.card-grid > .aud-card:nth-child(5){
+  --c:#e67396;--c-deep:#b23a63;--c-pill:#c2456c;--c-pill-fg:#ffffff;--c-pill-hover:#a83a5c;--c-tint:#fdeaf0;
+}
+.card-grid > .aud-card:nth-child(2),
+.card-grid > .aud-card:nth-child(6){
+  --c:#2f97d1;--c-deep:#1b6fa0;--c-pill:#1b6fa0;--c-pill-fg:#ffffff;--c-pill-hover:#14577e;--c-tint:#e1f1fb;
+}
+.card-grid > .aud-card:nth-child(3){
+  --c:#f0b429;--c-deep:#8a5a05;--c-pill:#ffd447;--c-pill-fg:#1f3340;--c-pill-hover:#ffe27a;--c-tint:#fff3cc;
+}
+.card-grid > .aud-card:nth-child(4){
+  --c:#6ab04c;--c-deep:#2e7340;--c-pill:#2e7340;--c-pill-fg:#ffffff;--c-pill-hover:#225a31;--c-tint:#e6f4dc;
+}
+.aud-card::before{content:"";position:absolute;top:0;left:0;right:0;height:7px;background:var(--c);}
+.aud-card:hover{box-shadow:0 24px 42px -18px rgba(31,51,64,.24);border-color:var(--c);}
+.aud-card:focus-visible{outline-color:var(--c-pill);}
+.aud-num{
+  top:18px;
+  right:20px;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-width:34px;
+  height:26px;
+  padding:0 9px;
+  border-radius:999px;
+  background:var(--c-tint);
+  color:var(--c-deep);
+  font-size:.8rem;
+  letter-spacing:.04em;
+}
+.aud-kicker{color:var(--c-deep);}
+.aud-card h3{color:#1f3340;}
+.aud-card > p{color:var(--ink-soft);}
+.aud-list{border-top-color:var(--line);}
+.aud-list li::before{background:var(--c);}
+.aud-card > p.aud-note{color:var(--ink-muted);}
+.aud-more{background:var(--c-pill);border-color:var(--c-pill);color:var(--c-pill-fg);box-shadow:0 10px 18px -12px rgba(31,51,64,.35);}
+.aud-card:hover .aud-more{background:var(--c-pill-hover);border-color:var(--c-pill-hover);color:var(--c-pill-fg);}
+.ico-rose{background:var(--d-pink-tint);color:var(--d-pink-deep);}
+.ico-blush{background:var(--d-sky-tint);color:var(--d-sky-deep);}
+.ico-terra{background:var(--d-yellow-tint);color:var(--d-yellow-deep);}
+.ico-butter{background:var(--d-green-tint);color:var(--d-green-deep);}
+.ico-sage{background:var(--d-pink-tint);color:var(--d-pink-deep);}
+.ico-cocoa{background:var(--d-sky-tint);color:var(--d-sky-deep);}
+
+/* ---------- 제작·월 관리 안내: 햇살 크림 ---------- */
+.section--tint{
+  background:linear-gradient(180deg,#fffbe6 0%, #f4fbf0 100%);
+  border-top:1px solid #e9e6b8;
+  border-bottom:1px solid #cfe6bd;
+}
+.pricing-quote{border:1.5px solid #bfe3f7;}
+.pricing-quote::before{width:96px;height:5px;background:linear-gradient(90deg,#f0b429 0%,#6ab04c 34%,#2f97d1 67%,#e67396 100%);}
+.pricing-quote::after{background:radial-gradient(circle,rgba(230,115,150,.22),rgba(230,115,150,0) 70%);}
+.pricing-quote-main{color:#1f3340;}
+.pricing-quote-sub{color:var(--d-sky-deep);}
+.plan{border:1.5px solid #cfe3ee;}
+.plan-tag{background:var(--d-yellow-tint);color:var(--d-yellow-deep);}
+.ck{background:var(--d-sky-tint);}
+.ck::after{border-color:var(--d-sky-deep);}
+.plan--feature{background:linear-gradient(160deg,#274c63 0%, #16303f 100%);border-color:transparent;box-shadow:0 30px 54px -26px rgba(22,48,63,.7);}
+.plan--feature .plan-tag{background:var(--d-yellow-bright);color:#1f3340;}
+.plan--feature .ck{background:rgba(255,212,71,.18);}
+.plan--feature .ck::after{border-color:#ffd447;}
+.plan--feature .btn{background:var(--d-yellow-bright);color:#1f3340;}
+.plan--feature .btn:hover{background:#ffe27a;}
+.plan--feature :focus-visible{outline-color:#ffd447;}
+.pricing-note{background:#fff;border-color:var(--d-yellow);color:var(--d-yellow-deep);}
+
+/* ---------- 버튼·제작 사례 ---------- */
+.btn-primary{background:var(--d-sky-btn);color:#fff;box-shadow:0 14px 26px -14px rgba(28,121,176,.55);}
+.btn-primary:hover{background:var(--d-sky-deep);}
+.btn-secondary{background:var(--d-green-deep);color:#fff;box-shadow:0 14px 26px -14px rgba(46,115,64,.5);}
+.btn-secondary:hover{background:#225a31;}
+.btn-ghost{background:#fff;border-color:#bfe3f7;color:var(--d-sky-deep);}
+.btn-ghost:hover{background:var(--d-sky-tint);color:var(--d-sky-deep);}
+.skip-link{background:var(--d-sky-deep);}
+.work-card{border:1.5px solid var(--line);}
+.work-card:hover{box-shadow:0 30px 50px -24px rgba(31,51,64,.28);border-color:var(--d-sky);}
+.work-flag{background:#ffd447;color:#1f3340;}
+
+/* ---------- 문의하기: 딥 네이비에 옐로우·하늘·연분홍 ---------- */
+.contact-panel{background:linear-gradient(150deg,#274c63 0%, #1c3a4d 55%, #152c3b 100%);box-shadow:0 34px 60px -30px rgba(15,34,46,.7);}
+.contact-panel::before{background:radial-gradient(circle,rgba(255,212,71,.14),rgba(255,212,71,0) 70%);}
+.eyebrow--light{background:#ffd447;color:#1f3340;}
+.eyebrow--light::before{background:#e67396;}
+.contact-main h2{color:#f7fcff;}
+.contact-main > p{color:#d3e3ee;}
+.step-num{background:rgba(255,212,71,.16);border-color:rgba(255,212,71,.45);color:#ffd447;}
+.steps strong{color:#f7fcff;}
+.steps p{color:#c6d9e6;}
+.contact-tag{background:var(--d-yellow-tint);color:var(--d-yellow-deep);}
+.c-ico{color:var(--d-sky-deep);}
+.contact-panel .btn-primary{background:var(--d-sky-btn);color:#fff;}
+.contact-panel .btn-primary:hover{background:var(--d-sky-deep);}
+
+/* ---------- 푸터 ---------- */
+.site-footer{background:linear-gradient(180deg,#fffbe6 0%, #fdf3f6 100%);border-top:5px solid var(--d-yellow-bright);}
+.footer-brand strong{color:#1f3340;}
+.footer-brand p{color:var(--ink-muted);}
+.footer-nav a{color:var(--ink-soft);}
+.footer-nav a:hover{color:var(--d-sky-deep);}
+.footer-copy{border-top-color:#e3e7d2;color:var(--ink-muted);}
+.site-footer .brand-mark rect{fill:var(--d-sky-deep);}
+.site-footer .brand-mark circle{fill:#f2fbff;}
+.site-footer .brand-mark path{fill:var(--d-yellow-bright);}
